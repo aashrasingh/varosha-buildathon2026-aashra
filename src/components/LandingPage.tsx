@@ -20,16 +20,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
             href="#top"
             className="flex items-center gap-gutter-sm text-light-on-surface no-underline whitespace-nowrap shrink-0"
           >
-            <div
-              className="w-9 h-9 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm"
-              aria-hidden="true"
-            >
-              <span
-                className="material-symbols-outlined text-[20px]"
-                style={{ fontVariationSettings: "'FILL' 1" }}
-              >
-                verified_user
-              </span>
+            <div className="w-9 h-9 rounded-sm bg-white flex items-center justify-center shrink-0 overflow-hidden">
+              <img
+                src="/assets/aistudio/Gemini_Generated_Image_dttr0kdttr0kdttr_1b3efc9a.png"
+                alt=""
+                aria-hidden="true"
+                className="w-full h-full object-contain scale-[1.55]"
+              />
             </div>
             <span className="font-headline text-headline-md text-light-on-surface whitespace-nowrap shrink-0">
               Varosha
@@ -831,16 +828,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
       <footer className="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-xl px-gutter-md sm:px-gutter-lg">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
           <div className="flex items-center gap-gutter-sm">
-            <div
-              className="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0"
-              aria-hidden="true"
-            >
-              <span
-                className="material-symbols-outlined text-[18px]"
-                style={{ fontVariationSettings: "'FILL' 1" }}
-              >
-                verified_user
-              </span>
+            <div className="w-8 h-8 rounded-sm bg-white flex items-center justify-center shrink-0 overflow-hidden">
+              <img
+                src="/assets/aistudio/Gemini_Generated_Image_dttr0kdttr0kdttr_1b3efc9a.png"
+                alt=""
+                aria-hidden="true"
+                className="w-full h-full object-contain scale-[1.55]"
+              />
             </div>
             <span className="font-body text-body-sm text-light-on-surface-variant">
               Varosha · evidence, not accusations.

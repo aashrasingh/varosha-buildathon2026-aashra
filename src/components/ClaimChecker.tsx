@@ -193,16 +193,13 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
             onClick={onBackHome}
             className="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0 text-left cursor-pointer group"
           >
-            <div
-              className="w-9 h-9 sm:w-10 sm:h-10 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm group-hover:opacity-95 transition-opacity"
-              aria-hidden="true"
-            >
-              <span
-                className="material-symbols-outlined text-[20px] sm:text-[22px]"
-                style={{ fontVariationSettings: "'FILL' 1" }}
-              >
-                verified_user
-              </span>
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-sm bg-white flex items-center justify-center shrink-0 overflow-hidden group-hover:opacity-90 transition-opacity">
+              <img
+                src="/assets/aistudio/Gemini_Generated_Image_dttr0kdttr0kdttr_1b3efc9a.png"
+                alt=""
+                aria-hidden="true"
+                className="w-full h-full object-contain scale-[1.55]"
+              />
             </div>
             <div className="min-w-0">
               <h1 className="font-headline text-headline-md text-light-on-surface leading-tight m-0">
