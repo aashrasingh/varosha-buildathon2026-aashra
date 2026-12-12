@@ -1,0 +1,757 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varosha · Claim Check Results</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="19beb50e384fab2b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F6B3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5EE',
+        'on-success-container': '#0B4D2B',
+        'warning': '#855207',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF4E3',
+        'on-warning-container': '#5E3904',
+        'info': '#1E40AF',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3FF',
+        'on-info-container': '#162F80',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#172554',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDD5',
+        'light-on-tertiary-container': '#431407',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEA',
+        'light-on-error-container': '#7A110C',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#B9C7DF',
+        'dark-on-secondary': '#1E293B',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FDBA74',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#7C2D12',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .varosha-chevron { transform: rotate(90deg); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ============ HEADER ============ -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="../landing/VaroshaLanding.html" class="flex items-center gap-gutter-md min-w-0 no-underline">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          </div>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Varosha</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Check a university, consultancy or scholarship claim before you pay anyone</p>
+          </div>
+        </a>
+
+        <div class="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant shrink-0">
+          <span class="w-2 h-2 rounded-full bg-success shrink-0"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Model ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ MAIN WORKSPACE ============ -->
+    <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg sm:py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Step Progress Bar (Step 3 Active) -->
+      <nav aria-label="Verification progress" class="grid grid-cols-3 gap-gutter-sm bg-light-surface-container-low p-1.5 rounded-md border border-light-outline-variant">
+        <a href="../claim-check/VaroshaClaimCheck.html" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">1. Paste claim</span>
+        </a>
+        <a href="../claim-check-loading/VaroshaLoading.html" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">2. Verify registers</span>
+        </a>
+        <div class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">fact_check</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">3. Review evidence</span>
+        </div>
+      </nav>
+
+      <!-- ============ VERDICT BANNER ============ -->
+      <div class="rounded-lg border p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md shadow-sm bg-light-error-container border-light-error text-light-on-error-container" role="status">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center shrink-0 bg-light-error text-light-on-error">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gpp_bad</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg m-0">Serious contradictions</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md m-0 text-pretty">
+            Independent sources contradict what you were told. Do not pay anything yet — start with the checklist below.
+          </p>
+        </div>
+      </div>
+
+      <!-- ============ CASE SUMMARY & WEBSITE CHECK (2-COL ON DESKTOP) ============ -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Case Summary -->
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface m-0">Case summary</h3>
+          <dl class="grid grid-cols-[minmax(96px,auto)_1fr] gap-x-gutter-md gap-y-gutter-sm font-body text-body-md m-0">
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Checked</dt>
+            <dd class="m-0 text-light-on-surface self-center">University of Manchester · Bright Path Education</dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Risk</dt>
+            <dd class="m-0 self-center">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">LOW</span>
+            </dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Register</dt>
+            <dd class="m-0 self-center">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Jurisdiction</dt>
+            <dd class="m-0 text-light-on-surface self-center">England, UK</dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Matched</dt>
+            <dd class="m-0 text-light-on-surface self-center">University of Manchester</dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Case ID</dt>
+            <dd class="m-0 font-mono text-mono-sm text-light-on-surface-variant break-all self-center">be5db3de-15ae-41fc-8dd9-d178d5316dde</dd>
+
+            <dt class="text-light-on-surface-variant font-label text-label-md self-center">Completed in</dt>
+            <dd class="m-0 text-light-on-surface tabular-nums self-center">45.2s</dd>
+          </dl>
+        </article>
+
+        <!-- Website Check -->
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface m-0">Website check</h3>
+          <div class="flex-1 rounded-md border p-gutter-md flex items-start gap-gutter-sm bg-light-error-container border-light-error text-light-on-error-container">
+            <span class="material-symbols-outlined text-[22px] shrink-0 mt-0.5" aria-hidden="true">dangerous</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 data-design-text-token="title-md" class="font-title text-title-md m-0">That is not the university&#39;s official website</h4>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm m-0">
+                You were given <span class="font-mono">bright-path-edu.com</span>. The register lists <span class="font-mono">manchester.ac.uk</span>.
+              </p>
+              <div class="pt-gutter-xs">
+                <a href="https://www.manchester.ac.uk" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-light-on-error-container underline underline-offset-2 hover:opacity-80">
+                  Open the official site
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- ============ WHAT STANDS OUT ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface m-0">What stands out</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface m-0 text-pretty">
+          The automated reasoner did not return a usable assessment, so no risk level above Low is claimed. The evidence list below was still checked deterministically.
+        </p>
+      </article>
+
+      <!-- ============ EVERY CLAIM, CHECKED SEPARATELY ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface m-0">Every claim, checked separately</h2>
+
+        <!-- Mobile Stacked Cards (< md) -->
+        <div class="flex flex-col gap-gutter-sm md:hidden">
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C1 · guarantee</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">Bright Path Education guarantees my University of Manchester offer</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E3, E4</span>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C2 · fee</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">The claimed fee for the program is GBP 28,000</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E1</span>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C3 · fee</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">I must pay a processing fee today</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E1</span>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C4 · fee</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">Bright Path Education claims to waive the GBP 28,000 fee</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E1</span>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C5 · other</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">The university has approved me</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E1, E2, E4</span>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-error-container/40 border border-light-error flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">C6 · website</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase bg-light-error-container text-light-on-error-container border-light-error">CONTRADICTED</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface m-0">The official site of Bright Path Education is bright-path-edu.com</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">Backed by: E1, E2, E4</span>
+          </div>
+        </div>
+
+        <!-- Desktop Table (md+) -->
+        <div class="hidden md:block overflow-x-auto">
+          <table class="w-full border-collapse text-left">
+            <thead>
+              <tr class="border-b border-light-outline-variant">
+                <th class="pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase">Claim</th>
+                <th class="pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase">Type</th>
+                <th class="pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase">Status</th>
+                <th class="pb-2 font-label text-label-md text-light-on-surface-variant uppercase">Backed by</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-light-outline-variant">
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">Bright Path Education guarantees my University of Manchester offer</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C1</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">guarantee</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E3, E4</td>
+              </tr>
+              <tr class="border-b border-light-outline-variant">
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">The claimed fee for the program is GBP 28,000</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C2</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">fee</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E1</td>
+              </tr>
+              <tr class="border-b border-light-outline-variant">
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">I must pay a processing fee today</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C3</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">fee</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E1</td>
+              </tr>
+              <tr class="border-b border-light-outline-variant">
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">Bright Path Education claims to waive the GBP 28,000 fee</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C4</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">fee</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E1</td>
+              </tr>
+              <tr class="border-b border-light-outline-variant">
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">The university has approved me</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C5</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">other</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">VERIFIED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E1, E2, E4</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-gutter-md align-top">
+                  <div class="font-body text-body-md text-light-on-surface">The official site of Bright Path Education is bright-path-edu.com</div>
+                  <div class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5">C6</div>
+                </td>
+                <td class="py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant">website</td>
+                <td class="py-3 pr-gutter-md align-top"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-light-error-container text-light-on-error-container border-light-error">CONTRADICTED</span></td>
+                <td class="py-3 align-top font-mono text-mono-sm text-light-on-surface-variant">E1, E2, E4</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- ============ WHERE THIS COMES FROM (EVIDENCE ACCORDIONS) ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface m-0">Where this comes from</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant m-0">
+            Every line in the report above points at one of these. Nothing is asserted without a source.
+          </p>
+        </div>
+
+        <div class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+          <details class="py-2">
+            <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">E1</span>
+              <span class="flex-1">Register match</span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">STATIC</span>
+            </summary>
+            <div class="pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs">
+              <div class="font-body text-body-md text-light-on-surface">University of Manchester — Registered Higher Education Provider (England, UK).</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Office for Students (OfS) Register of Registered Providers</div>
+              <div><a href="https://www.officeforstudents.org.uk/so-providers/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-primary underline underline-offset-2">Open source</a></div>
+            </div>
+          </details>
+
+          <details class="py-2">
+            <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">E2</span>
+              <span class="flex-1">Domain registration date (RDAP)</span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-info-container text-on-info-container border-info">CACHED</span>
+            </summary>
+            <div class="pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs">
+              <div class="font-body text-body-md text-light-on-surface">No active RDAP registration record could be retrieved for bright-path-edu.com.</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">RDAP Lookup Cache</div>
+            </div>
+          </details>
+
+          <details class="py-2">
+            <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">E3</span>
+              <span class="flex-1">Submitted website reachability</span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-info-container text-on-info-container border-info">LIVE</span>
+            </summary>
+            <div class="pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs">
+              <div class="font-body text-body-md text-light-on-surface">Domain bright-path-edu.com was named in the claim, but its site could not be reached.</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Live HTTP Reachability Probe</div>
+            </div>
+          </details>
+
+          <details class="py-2">
+            <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">E4</span>
+              <span class="flex-1">Website domain vs the institution&#39;s official domain</span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase bg-success-container text-on-success-container border-success">STATIC</span>
+            </summary>
+            <div class="pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs">
+              <div class="font-body text-body-md text-light-on-surface">Submitted bright-path-edu.com does not match official institutional domain manchester.ac.uk.</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Official Institutional Domain Directory</div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ============ WHAT TO DO NEXT ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface m-0">What to do next</h2>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase m-0">Check the register yourself</h3>
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Office for Students (OfS) Register of Registered Providers</span>
+            <a href="https://www.officeforstudents.org.uk/so-providers/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-primary underline underline-offset-2 break-all">
+              https://www.officeforstudents.org.uk/so-providers/
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase m-0">Ask them</h3>
+          <ul class="flex flex-col gap-gutter-sm m-0 p-0 list-none">
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>Which university issued this, and can I see the offer letter on their own domain?</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>What is the written refund policy if the visa is refused?</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>Are these fees taken from the university&#39;s published fee page?</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase m-0">Before you pay, get these</h3>
+          <ul class="flex flex-col gap-gutter-sm m-0 p-0 list-none">
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>Written offer letter on university letterhead</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>Signed refund / cancellation policy</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_small</span>
+              <span>Bank details matching the registered company name exactly</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase m-0">What a real offer looks like</h3>
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface">
+            Genuine offers are issued through the university&#39;s official applicant portal or an @manchester.ac.uk address, never via an urgent same-day processing fee to waive tuition.
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ OUR OWN CHECK ON THIS REPORT (SELF-AUDIT) ============ -->
+      <article class="bg-warning-container border border-warning text-on-warning-container rounded-lg p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md">
+        <span class="material-symbols-outlined text-[22px] shrink-0 mt-0.5" aria-hidden="true">warning</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md m-0">Our own check on this report</h2>
+          <p data-design-text-token="title-md" class="font-title text-title-md m-0">The report did not pass its own audit</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md m-0">
+            After 1 attempt(s) some claims were still left without a source. Treat those specific claims as unproven — they are the ones to chase yourself.
+          </p>
+          <ul class="flex flex-col gap-gutter-xs m-0 p-0 list-none pt-gutter-xs">
+            <li class="flex items-start gap-gutter-sm font-body text-body-sm">
+              <span class="material-symbols-outlined text-[16px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+              <span>The automated auditor did not return a usable result.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm font-body text-body-sm">
+              <span class="material-symbols-outlined text-[16px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+              <span>The self-audit step could not run. The deterministic citation and grounding gates did run, so the citation contract and the level cap were still enforced, but no model critic reviewed the wording.</span>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ============ HOW THIS WAS CHECKED (11-AGENT TRACE) ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <details>
+          <summary class="cursor-pointer list-none flex flex-wrap items-center justify-between gap-gutter-sm select-none">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface m-0">How this was checked</h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">11 agents · 45.2s</span>
+          </summary>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm m-0">
+            11 agents, 45.2s of model time. The judgement calls are made by these agents; the facts are decided by the gates between them.
+          </p>
+
+          <div class="pt-gutter-md overflow-x-auto">
+            <table class="w-full border-collapse text-left">
+              <thead>
+                <tr class="border-b border-light-outline-variant">
+                  <th class="pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase">Agent</th>
+                  <th class="pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase">Did</th>
+                  <th class="pb-2 font-label text-label-md text-light-on-surface-variant uppercase text-right">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Sanitiser</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">HTML stripped, PII redacted (none found)</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">1ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Planner</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Retrieval plan built (10 steps)</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Evidence retrieval</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Domain bright-path-edu.com named, but neither its site nor its registration record could be retrieved</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">10.1s</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Extractor</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Extracted 6 claim(s)</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">32.2s</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Register match</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">verified as University of Manchester</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Domain cross-check</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">submitted bright-path-edu.com vs official manchester.ac.uk -&gt; mismatch</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Risk reasoner</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Low · 0 reason(s)</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">2.7s</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Citation gate</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">All citations resolved against retrieved evidence</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">1ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Self-audit</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Audit step skipped due to model critic timeout</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+                <tr class="border-b border-light-outline-variant"><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Action planner</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Generated student verification checklist</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+                <tr><td class="py-2 pr-gutter-md font-label text-label-md text-light-on-surface">Grounding gate</td><td class="py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant">Envelope validated · Low confirmed</td><td class="py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right">0ms</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </article>
+
+      <!-- Disclaimer -->
+      <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">
+        This is a risk assessment to inform your decision, not a verdict.
+      </div>
+
+      <!-- ============ YOUR CALL (DECISION CARD) ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface m-0">Your call</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant m-0">
+            You decide — the check only brings you the evidence. Nothing is sent anywhere.
+          </p>
+        </header>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" data-dec="investigate_further" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">plagiarism</span>
+            <span data-design-text-token="label-lg">Investigate further</span>
+          </button>
+          <button type="button" data-dec="accept" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">I accept this — move on</span>
+          </button>
+          <button type="button" data-dec="dismiss" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Dismiss, I have decided</span>
+          </button>
+        </div>
+
+        <div id="scope" hidden class="flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase m-0">What should we dig into?</h3>
+          <div id="scopebox" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+              <input type="checkbox" value="domain_history" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface">Website and domain history</span>
+            </label>
+            <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+              <input type="checkbox" value="company_registry" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface">Consultancy company register</span>
+            </label>
+            <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+              <input type="checkbox" value="fee_verification" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface">Published fee verification</span>
+            </label>
+            <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+              <input type="checkbox" value="advisories" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface">Government travel advisories</span>
+            </label>
+          </div>
+          <div>
+            <button type="button" id="gofurther" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Run the deeper check</span>
+            </button>
+          </div>
+        </div>
+        <div id="dout"></div>
+      </article>
+
+      <!-- ============ RAW REPORT ============ -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface m-0">Raw report</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant m-0">The complete evidence envelope, exactly as the API returns it.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="copy" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-md">Copy JSON</span>
+            </button>
+            <button id="dl" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+              <span data-design-text-token="label-md">Download</span>
+            </button>
+          </div>
+        </div>
+
+        <details class="border-t border-light-outline-variant pt-gutter-sm">
+          <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-2 font-label text-label-lg text-light-on-surface select-none">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+            <span data-design-text-token="label-lg">Show JSON</span>
+          </summary>
+          <div class="pt-gutter-sm">
+            <pre id="raw" class="font-mono text-mono-sm text-light-on-surface bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md max-h-[360px] overflow-auto whitespace-pre-wrap break-words m-0">{
+  &#34;case_id&#34;: &#34;be5db3de-15ae-41fc-8dd9-d178d5316dde&#34;,
+  &#34;verdict&#34;: &#34;serious_contradictions&#34;,
+  &#34;institution&#34;: &#34;University of Manchester&#34;,
+  &#34;consultancy&#34;: &#34;Bright Path Education&#34;,
+  &#34;official_domain_check&#34;: {
+    &#34;submitted_domain&#34;: &#34;bright-path-edu.com&#34;,
+    &#34;official_domain&#34;: &#34;manchester.ac.uk&#34;,
+    &#34;match&#34;: &#34;mismatch&#34;
+  }
+}</pre>
+          </div>
+        </details>
+      </article>
+
+      <!-- Check Another Claim -->
+      <div class="flex justify-center pt-gutter-sm">
+        <a href="../claim-check/VaroshaClaimCheck.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shadow-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-lg">Check another claim</span>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-lg px-gutter-md">
+      <p data-design-text-token="body-sm" class="max-w-4xl mx-auto text-center font-body text-body-sm text-light-on-surface-variant text-pretty">
+        Varosha · evidence, not accusations. A red flag is a reason to verify, not proof of fraud.
+      </p>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      document.querySelectorAll("[data-dec]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var d = btn.getAttribute("data-dec");
+          document.getElementById("scope").hidden = d !== "investigate_further";
+          if (d !== "investigate_further") {
+            var out = document.getElementById("dout");
+            out.innerHTML = "";
+            var div = document.createElement("div");
+            div.className = "rounded-md border bg-success-container border-success text-on-success-container p-gutter-md font-body text-body-sm";
+            div.textContent = d === "accept"
+              ? "Noted — you have accepted this assessment. Nothing was sent anywhere."
+              : "Noted — you have dismissed this assessment. Nothing was sent anywhere.";
+            out.appendChild(div);
+          }
+        });
+      });
+
+      var copyBtn = document.getElementById("copy");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          var t = document.getElementById("raw").textContent;
+          var label = copyBtn.querySelector("span:last-child");
+          var done = function () {
+            if (label) label.textContent = "Copied";
+            setTimeout(function () { if (label) label.textContent = "Copy JSON"; }, 1600);
+          };
+          if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, done);
+          else done();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

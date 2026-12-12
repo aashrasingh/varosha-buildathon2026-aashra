@@ -1,0 +1,715 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varosha · Verify study-abroad claims before you pay</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="19beb50e384fab2b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F6B3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5EE',
+        'on-success-container': '#0B4D2B',
+        'warning': '#855207',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF4E3',
+        'on-warning-container': '#5E3904',
+        'info': '#1E40AF',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3FF',
+        'on-info-container': '#162F80',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#172554',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDD5',
+        'light-on-tertiary-container': '#431407',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEA',
+        'light-on-error-container': '#7A110C',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#B9C7DF',
+        'dark-on-secondary': '#1E293B',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FDBA74',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#7C2D12',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .varosha-chevron { transform: rotate(90deg); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ============ TOP NAVIGATION ============ -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-on-surface no-underline">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          </div>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Varosha</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Features</a>
+          <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">How it works</a>
+          <a href="#testimonials" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Stories</a>
+          <a href="#pricing" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Pricing</a>
+          <a href="#faq" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../claim-check/VaroshaClaimCheck.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Open Claim Checker</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- ============ HERO SECTION ============ -->
+      <section class="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg pt-gutter-xl pb-section sm:py-16 flex flex-col items-center text-center gap-gutter-lg">
+        <div class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shield_lock</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">11-agent evidence engine · Free for students</span>
+        </div>
+
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface max-w-3xl text-balance">
+          Verify any study-abroad claim before you pay anyone.
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+          Paste an offer letter, consultancy message, or scholarship promise. Varosha extracts every claim and cross-checks it against official university registers, domain records, and published tuition fees.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-gutter-sm w-full sm:w-auto">
+          <a href="../claim-check/VaroshaClaimCheck.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg">Start a Claim Check</span>
+          </a>
+
+          <a href="#how-it-works" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">See how it works</span>
+          </a>
+        </div>
+
+        <!-- Product Preview Card -->
+        <div class="w-full max-w-4xl mt-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-xl shadow-sm overflow-hidden text-left">
+          <div class="px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">varosha.app · Case VAR-2026-0842</span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">gpp_bad</span>
+              <span>High risk</span>
+            </span>
+          </div>
+
+          <div class="p-gutter-md sm:p-gutter-lg grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">Submitted claim</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                &#34;Bright Path Education guarantees my University of Manchester offer, waives the £28,000 fee if I pay a processing fee today at bright-path-edu.com.&#34;
+              </p>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">guarantee</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">fee_waiver</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">domain</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded-md bg-light-error-container border border-light-error text-light-on-error-container flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[22px] shrink-0 mt-0.5" aria-hidden="true">dangerous</span>
+                <div class="flex flex-col gap-1">
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md">Serious contradictions found</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm">
+                    Submitted domain <span class="font-mono">bright-path-edu.com</span> does not match the official register (<span class="font-mono">manchester.ac.uk</span>).
+                  </p>
+                </div>
+              </div>
+              <div class="pt-gutter-xs border-t border-light-error/30 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md">3 claims checked · 3 official sources</span>
+                <a href="../claim-check/VaroshaClaimCheck.html" class="font-label text-label-md underline underline-offset-2">Try live check</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRUSTED REGISTERS STRIP ============ -->
+      <section class="border-y border-light-outline-variant bg-light-surface-container-lowest py-gutter-lg">
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col items-center gap-gutter-md">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase text-center">
+            Cross-checks against official higher-education &amp; domain registers
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-x-gutter-xl gap-y-gutter-sm text-light-on-surface-variant">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Office for Students</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">Jisc .ac.uk Registry</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">GOV.UK Sponsor List</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">UCAS</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">CRICOS Australia</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">ENIC-NARIC</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FEATURES GRID ============ -->
+      <section id="features" class="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg py-section sm:py-16 flex flex-col gap-gutter-xl">
+        <div class="flex flex-col items-center text-center gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Why students use Varosha</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+            Built to replace guesswork with verifiable, cited facts before you sign an offer or transfer tuition.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">account_balance</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Official register matching</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Confirms whether an institution holds degree-awarding powers and active sponsor status in its national register.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">language</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Domain &amp; lookalike checks</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Compares consultancy URLs and email domains directly against the university&#39;s verified institutional domain.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">payments</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Published fee verification</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Flags suspicious tuition waivers, urgent &#34;processing fees,&#34; or quoted amounts that conflict with published international rates.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">fact_check</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Claim-by-claim breakdown</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Splits a long message into individual claims and marks each one as supported, contradicted, or unproven.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">checklist</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Next-step student checklist</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Gives you the exact questions to ask, documents to demand before paying, and direct register links to verify yourself.
+            </p>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">lock</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Private &amp; citation-gated</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Nothing is ever sent to a consultancy or university. Every finding must pass a strict grounding gate with a real source.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section id="how-it-works" class="bg-light-surface-container-low border-y border-light-outline-variant py-section sm:py-16">
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">How a check works</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+              Three calm steps from a confusing WhatsApp or email offer to a grounded evidence report.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">Step 1 · Paste</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Share the message or offer</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Paste the consultancy text, scholarship email, or website URL—or start with one of four realistic sample claims.
+              </p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">Step 2 · Verify</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Eleven agents cross-check</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Specialized agents extract entities, match national registers, inspect domain records, and audit every citation.
+              </p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">Step 3 · Decide</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Review evidence &amp; act safely</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                See a plain-English verdict, inspect every source link, or run a deeper follow-up check before you decide.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section id="testimonials" class="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg py-section sm:py-16 flex flex-col gap-gutter-xl">
+        <div class="flex flex-col items-center text-center gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Trusted by applicants &amp; advisors</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+            Clear evidence helps students avoid costly mistakes without slowing down legitimate applications.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              &#34;An agent asked me for a £1,200 &#39;priority waiver&#39; deposit by Friday. Varosha showed their domain wasn&#39;t on the university&#39;s partner list and saved me from paying.&#34;
+            </p>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ananya Sharma</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MSc Applicant · Bengaluru</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              &#34;I love that it doesn&#39;t just shout &#39;scam&#39;—it gives the exact Office for Students link and official admissions email so students can verify it themselves.&#34;
+            </p>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daniel Okafor</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">International Student Advisor · Lagos</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              &#34;Checking my offer letter took under a minute. Seeing every claim broken down with its own source gave my family real peace of mind.&#34;
+            </p>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mei-Ling Chen</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Postgraduate Student · Taipei</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PRICING PLANS ============ -->
+      <section id="pricing" class="bg-light-surface-container-low border-y border-light-outline-variant py-section sm:py-16">
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Simple, transparent pricing</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+              Start verifying offers for free as a student, or upgrade for unlimited deep checks and advisor team tools.
+            </p>
+
+            <!-- Billing Cycle Toggle -->
+            <div class="inline-flex items-center gap-gutter-xs p-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant mt-gutter-xs" role="group" aria-label="Billing cycle">
+              <button type="button" id="bill-monthly" data-bill="monthly" aria-pressed="true" class="px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">Monthly</button>
+              <button type="button" id="bill-annual" data-bill="annual" aria-pressed="false" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                <span>Annually</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Save 20%</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Plan 1: Student Free -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Student Free</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    For prospective students verifying their own offers before paying.
+                  </p>
+                </div>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">$0</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm m-0 p-0 list-none pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>5 full claim checks per month</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Official university &amp; domain check</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Next-step verification checklist</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Private — nothing shared externally</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../claim-check/VaroshaClaimCheck.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Start Free Check</span>
+              </a>
+            </article>
+
+            <!-- Plan 2: Applicant Plus (Highlighted) -->
+            <article class="h-full bg-light-surface-container-lowest border-2 border-light-primary rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Applicant Plus</h3>
+                    <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Most popular</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    For active applicants comparing multiple universities, fees, and agents.
+                  </p>
+                </div>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-price-monthly="$9" data-price-annual="$7" data-design-text-token="display-lg" class="plan-price font-display text-display-lg text-light-on-surface tabular-nums">$9</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm m-0 p-0 list-none pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Unlimited claim &amp; offer checks</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Deep domain &amp; company registry history</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Published international fee comparison</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Downloadable JSON &amp; evidence reports</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../claim-check/VaroshaClaimCheck.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Try Applicant Plus</span>
+              </a>
+            </article>
+
+            <!-- Plan 3: Advisor & University -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Advisor &amp; University</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    For student counselors, high schools, and international admissions teams.
+                  </p>
+                </div>
+
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-price-monthly="$49" data-price-annual="$39" data-design-text-token="display-lg" class="plan-price font-display text-display-lg text-light-on-surface tabular-nums">$49</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">/ month</span>
+                </div>
+
+                <ul class="flex flex-col gap-gutter-sm m-0 p-0 list-none pt-gutter-sm border-t border-light-outline-variant">
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Up to 10 counselor &amp; staff seats</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Batch offer &amp; consultancy screening</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Webhook &amp; API register access</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                    <span>Priority verification support</span>
+                  </li>
+                </ul>
+              </div>
+
+              <a href="../claim-check/VaroshaClaimCheck.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Open Claim Checker</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section id="faq" class="max-w-3xl mx-auto w-full px-gutter-md sm:px-gutter-lg pb-section sm:pb-16 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col items-center text-center gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Frequently asked questions</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Everything you need to know about how Varosha checks claims.
+          </p>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg divide-y divide-light-outline-variant shadow-sm">
+          <details class="p-gutter-md sm:p-gutter-lg" open>
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-gutter-sm font-title text-title-md text-light-on-surface select-none">
+              <span>What is Varosha?</span>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm m-0">
+              Varosha is an evidence-first verification tool for prospective international students. It extracts specific claims from consultancy messages, offer letters, and scholarship emails, then checks them against official government and university registers.
+            </p>
+          </details>
+
+          <details class="p-gutter-md sm:p-gutter-lg">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-gutter-sm font-title text-title-md text-light-on-surface select-none">
+              <span>Does Varosha contact the consultancy or university?</span>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm m-0">
+              Never. Your check only queries public registers and published institutional pages. Nothing is ever sent to any third party.
+            </p>
+          </details>
+
+          <details class="p-gutter-md sm:p-gutter-lg">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-gutter-sm font-title text-title-md text-light-on-surface select-none">
+              <span>Is a red flag proof of fraud?</span>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm m-0">
+              No. Varosha surfaces evidence, not accusations. A contradiction or missing register entry is a reason to pause and verify directly with the university before transferring money.
+            </p>
+          </details>
+
+          <details class="p-gutter-md sm:p-gutter-lg">
+            <summary class="cursor-pointer list-none flex items-center justify-between gap-gutter-sm font-title text-title-md text-light-on-surface select-none">
+              <span>How long does a full check take?</span>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm m-0">
+              A live 11-agent verification usually completes in 30–60 seconds, and you can also test the full workflow immediately using the built-in sample claims.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ============ BOTTOM CTA BANNER ============ -->
+      <section class="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg pb-section">
+        <div class="bg-light-primary text-light-on-primary rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg shadow-sm">
+          <div class="flex flex-col gap-gutter-xs max-w-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary">Ready to check an offer?</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary/90 text-pretty">
+              Paste your message or try a sample scenario in the Claim Checker—no sign-up required.
+            </p>
+          </div>
+          <a href="../claim-check/VaroshaClaimCheck.html" class="w-full md:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span data-design-text-token="label-lg">Launch Claim Checker</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-xl px-gutter-md sm:px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Varosha · evidence, not accusations.
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#features" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Features</a>
+          <a href="#how-it-works" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">How it works</a>
+          <a href="#pricing" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">Pricing</a>
+          <a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface">FAQ</a>
+          <a href="../claim-check/VaroshaClaimCheck.html" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary hover:underline">Claim Checker</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      var monthlyBtn = document.getElementById("bill-monthly");
+      var annualBtn = document.getElementById("bill-annual");
+      var prices = document.querySelectorAll(".plan-price");
+      if (!monthlyBtn || !annualBtn) return;
+
+      function setBilling(mode) {
+        var isAnnual = mode === "annual";
+        monthlyBtn.setAttribute("aria-pressed", String(!isAnnual));
+        annualBtn.setAttribute("aria-pressed", String(isAnnual));
+
+        if (isAnnual) {
+          annualBtn.className = "px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change inline-flex items-center gap-gutter-xs";
+          monthlyBtn.className = "px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change";
+        } else {
+          monthlyBtn.className = "px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change";
+          annualBtn.className = "px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change inline-flex items-center gap-gutter-xs";
+        }
+
+        prices.forEach(function (el) {
+          el.textContent = isAnnual ? el.getAttribute("data-price-annual") : el.getAttribute("data-price-monthly");
+        });
+      }
+
+      monthlyBtn.addEventListener("click", function () { setBilling("monthly"); });
+      annualBtn.addEventListener("click", function () { setBilling("annual"); });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Varosha",
+  "description": "Evidence-first verification tool for prospective international students. Cross-check university offers, consultancy messages, and scholarship claims against official registers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

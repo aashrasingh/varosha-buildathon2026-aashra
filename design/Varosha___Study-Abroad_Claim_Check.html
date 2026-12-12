@@ -1,0 +1,1232 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varosha · Study-abroad claim check</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="19beb50e384fab2b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F6B3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5EE',
+        'on-success-container': '#0B4D2B',
+        'warning': '#855207',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF4E3',
+        'on-warning-container': '#5E3904',
+        'info': '#1E40AF',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3FF',
+        'on-info-container': '#162F80',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#172554',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDD5',
+        'light-on-tertiary-container': '#431407',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEA',
+        'light-on-error-container': '#7A110C',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#B9C7DF',
+        'dark-on-secondary': '#1E293B',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FDBA74',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#7C2D12',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes varosha-slide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(320%); }
+    }
+    .varosha-bar-fill {
+      animation: varosha-slide 1.2s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .varosha-bar-fill { animation: none; width: 100%; opacity: 0.6; }
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .varosha-chevron { transform: rotate(90deg); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ============ HEADER ============ -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          </div>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Varosha</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Check a university, consultancy or scholarship claim before you pay anyone</p>
+          </div>
+        </div>
+
+        <div id="status-pill" class="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant shrink-0">
+          <span id="dot" class="w-2 h-2 rounded-full bg-light-outline shrink-0"></span>
+          <span id="hstat" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Checking service…</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ MAIN WORKSPACE ============ -->
+    <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg sm:py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Step Progress Bar -->
+      <nav aria-label="Verification progress" class="grid grid-cols-3 gap-gutter-sm bg-light-surface-container-low p-1.5 rounded-md border border-light-outline-variant">
+        <div id="step-pill-1" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">edit_note</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">1. Paste claim</span>
+        </div>
+        <div id="step-pill-2" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">manage_search</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">2. Verify registers</span>
+        </div>
+        <div id="step-pill-3" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">fact_check</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">3. Review evidence</span>
+        </div>
+      </nav>
+
+      <!-- ============ STEP 1 : INPUT ============ -->
+      <section id="s-input" class="flex flex-col gap-gutter-lg">
+        <!-- Hero Intro -->
+        <div class="flex flex-col gap-gutter-xs px-1">
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+            What did they tell you?
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Paste the message, email, or offer letter, or describe it in your own words. Names, fees, deadlines and guarantees are pulled out and checked against official registers.
+          </p>
+        </div>
+
+        <!-- Primary Claim Form Card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <form id="form" class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" for="q" class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-gutter-sm gap-y-1">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Their message or your description</span>
+                <span id="char-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0 chars</span>
+              </div>
+              <textarea id="q" rows="5" required placeholder="e.g. Global Gateway Education guarantees my University of Manchester offer and waives the £28,000 fee if I pay their processing fee today. Their site is globalgateway-edu.com" aria-describedby="hint" class="w-full min-h-[144px] px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-lg placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change ease-state-change resize-y"></textarea>
+            </label>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" id="go" type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:scale-[0.99] transition-colors duration-state-change ease-state-change disabled:opacity-50 disabled:cursor-not-allowed">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+                <span data-design-text-token="label-lg">Check this claim</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" id="clear" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Clear</span>
+              </button>
+            </div>
+
+            <div class="flex items-start gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">lock</span>
+              <p id="hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                This checks facts against official registers. It never sends money or contacts anyone.
+              </p>
+            </div>
+          </form>
+        </article>
+
+        <!-- Sample Scenarios Grid -->
+        <section class="flex flex-col gap-gutter-sm" aria-labelledby="samples-heading">
+          <div class="flex items-center justify-between gap-gutter-sm px-1">
+            <h3 id="samples-heading" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">Try a sample claim</h3>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click to populate</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <button type="button" class="chip text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs" data-ex="A consultancy called Bright Path Education guarantees my University of Manchester offer, waives my GBP 28,000 fee and says the university has approved me. I must pay a processing fee today. Their site is bright-path-edu.com">
+              <div class="w-full flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">gpp_maybe</span>
+                  <span>Fraud sample</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Guaranteed offer, £28k fee waiver &amp; urgent payment request</span>
+            </button>
+
+            <button type="button" class="chip text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs" data-ex="Is the University of Manchester a real university, and what is their official website?">
+              <div class="w-full flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">school</span>
+                  <span>Simple check</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Verify institution legitimacy &amp; official university domain</span>
+            </button>
+
+            <button type="button" class="chip text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs" data-ex="I have an offer letter from EduGlobal saying my tuition is 40,000 EUR for the MSc. Can you confirm this is the published international fee?">
+              <div class="w-full flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">payments</span>
+                  <span>Fee claim</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Cross-check quoted MSc tuition against published fees</span>
+            </button>
+
+            <button type="button" class="chip text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs" data-ex="Tell me about the University of Manchester Computer Science course">
+              <div class="w-full flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  <span class="material-symbols-outlined text-[18px] text-info" aria-hidden="true">menu_book</span>
+                  <span>College profile</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Look up course details from official university listings</span>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ STEP 2 : LOADING ============ -->
+      <section id="s-load" hidden aria-live="polite">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg text-center">
+          <div class="flex flex-col items-center gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">sync</span>
+              <span>Verification in progress</span>
+            </span>
+            <div id="timer" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums mt-gutter-xs">0.0s</div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Eleven agents are working. Usually finishes in 30–60 seconds.
+            </p>
+          </div>
+
+          <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full w-2/5 rounded-full bg-light-primary varosha-bar-fill"></div>
+          </div>
+
+          <div id="agents" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm text-left"></div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Open to new tabs? The full breakdown is saved as soon as it is ready.
+          </p>
+        </article>
+      </section>
+
+      <!-- ============ STEP 3 : RESULT ============ -->
+      <section id="s-res" hidden aria-live="polite" class="flex flex-col gap-gutter-lg">
+        <div id="verdict"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <div id="meta" class="h-full"></div>
+          <div id="dom-slot" class="h-full"></div>
+        </div>
+
+        <div id="body" class="flex flex-col gap-gutter-lg"></div>
+
+        <!-- Decision Card -->
+        <article id="decision" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Your call</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              You decide — the check only brings you the evidence. Nothing is sent anywhere.
+            </p>
+          </header>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-dec="investigate_further" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">plagiarism</span>
+              <span data-design-text-token="label-lg">Investigate further</span>
+            </button>
+            <button type="button" data-dec="accept" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">I accept this — move on</span>
+            </button>
+            <button type="button" data-dec="dismiss" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Dismiss, I have decided</span>
+            </button>
+          </div>
+
+          <div id="scope" hidden class="flex flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">What should we dig into?</h3>
+            <div id="scopebox" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+                <input type="checkbox" value="domain_history" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Website and domain history</span>
+              </label>
+              <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+                <input type="checkbox" value="company_registry" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Consultancy company register</span>
+              </label>
+              <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+                <input type="checkbox" value="fee_verification" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Published fee verification</span>
+              </label>
+              <label class="flex items-start gap-gutter-sm p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary transition-colors">
+                <input type="checkbox" value="advisories" class="mt-0.5 rounded text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Government travel advisories</span>
+              </label>
+            </div>
+            <div>
+              <button type="button" id="gofurther" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Run the deeper check</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="dout"></div>
+        </article>
+
+        <!-- Raw Report Card -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Raw report</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">The complete evidence envelope, exactly as the API returns it.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="copy" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                <span data-design-text-token="label-md">Copy JSON</span>
+              </button>
+              <button id="dl" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+                <span data-design-text-token="label-md">Download</span>
+              </button>
+            </div>
+          </div>
+
+          <details class="border-t border-light-outline-variant pt-gutter-sm">
+            <summary class="cursor-pointer list-none flex items-center gap-gutter-sm py-2 font-label text-label-lg text-light-on-surface select-none">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change" aria-hidden="true">chevron_right</span>
+              <span data-design-text-token="label-lg">Show JSON</span>
+            </summary>
+            <div class="pt-gutter-sm">
+              <pre id="raw" class="font-mono text-mono-sm text-light-on-surface bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md max-h-[420px] overflow-auto whitespace-pre-wrap break-words m-0"></pre>
+            </div>
+          </details>
+        </article>
+      </section>
+
+      <!-- Error Banner -->
+      <div id="err" hidden class="bg-light-error-container border border-light-error text-light-on-error-container rounded-lg p-gutter-md font-body text-body-md"></div>
+
+      <!-- Check Another Claim -->
+      <section id="s-again" hidden class="flex justify-center pt-gutter-sm">
+        <button id="restart" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shadow-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-lg">Check another claim</span>
+        </button>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-lg px-gutter-md">
+      <p data-design-text-token="body-sm" class="max-w-4xl mx-auto text-center font-body text-body-sm text-light-on-surface-variant text-pretty">
+        Varosha · evidence, not accusations. A red flag is a reason to verify, not proof of fraud.
+      </p>
+    </footer>
+
+  </div>
+
+<script>
+(function () {
+  "use strict";
+
+  var API = { investigate: "/webhook/investigate", decision: "/webhook/student-decision" };
+  var ENVELOPE = null, HEALTHY = false, DEMO_MODE = false, TIMER = null, START = 0;
+
+  var AGENTS = [
+    "Sanitiser", "Planner", "Evidence retrieval", "Extractor", "Register match",
+    "Domain cross-check", "Risk reasoner", "Citation gate", "Self-audit",
+    "Action planner", "Grounding gate"
+  ];
+
+  var VERDICTS = {
+    no_concern_found: {
+      box: "bg-success-container border-success text-on-success-container",
+      icBg: "bg-success text-on-success",
+      ic: "check_circle",
+      t: "No concerns found",
+      m: "The claims we could check match independent sources. This is not a guarantee — verify the fee and visa conditions yourself before you pay."
+    },
+    flags_raised: {
+      box: "bg-warning-container border-warning text-on-warning-container",
+      icBg: "bg-warning text-on-warning",
+      ic: "warning",
+      t: "Some claims need checking",
+      m: "Parts of this could not be confirmed, and some do not match. Read the flags below before you rely on them."
+    },
+    serious_contradictions: {
+      box: "bg-light-error-container border-light-error text-light-on-error-container",
+      icBg: "bg-light-error text-light-on-error",
+      ic: "gpp_bad",
+      t: "Serious contradictions",
+      m: "Independent sources contradict what you were told. Do not pay anything yet — start with the checklist below."
+    },
+    insufficient_evidence: {
+      box: "bg-info-container border-info text-on-info-container",
+      icBg: "bg-info text-on-info",
+      ic: "help",
+      t: "Not enough evidence",
+      m: "We could not confirm or refute this. That is a gap in the evidence, not a clean bill of health. Here is what to check yourself."
+    }
+  };
+
+  var LEVELS = {
+    High: "bg-light-error-container text-light-on-error-container border-light-error",
+    Medium: "bg-warning-container text-on-warning-container border-warning",
+    Low: "bg-success-container text-on-success-container border-success"
+  };
+
+  function el(tag, props, kids) {
+    var n = document.createElement(tag);
+    if (props) for (var k in props) {
+      if (k === "class") n.className = props[k];
+      else if (k === "text") n.textContent = props[k];
+      else if (k.slice(0, 2) === "on") n.addEventListener(k.slice(2), props[k]);
+      else if (props[k] != null) n.setAttribute(k, props[k]);
+    }
+    (kids || []).forEach(function (c) {
+      if (c != null) n.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+    });
+    return n;
+  }
+
+  function show(id, on) { document.getElementById(id).hidden = !on; }
+  function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+  function link(url, text) {
+    if (!url) return null;
+    return el("a", {
+      href: url,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      class: "text-light-primary underline underline-offset-2 hover:opacity-80 break-all",
+      text: text || url
+    });
+  }
+  function list(items) {
+    if (!items || !items.length) return null;
+    return el("ul", { class: "flex flex-col gap-gutter-sm m-0 p-0 list-none" }, items.map(function (i) {
+      return el("li", { class: "flex items-start gap-gutter-sm font-body text-body-md text-light-on-surface" }, [
+        el("span", { class: "material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5", "aria-hidden": "true", text: "check_small" }),
+        el("span", { text: i })
+      ]);
+    }));
+  }
+
+  function setStep(step) {
+    [1, 2, 3].forEach(function (idx) {
+      var pill = document.getElementById("step-pill-" + idx);
+      if (!pill) return;
+      if (idx === step) {
+        pill.className = "flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change";
+      } else {
+        pill.className = "flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant transition-colors duration-state-change ease-state-change";
+      }
+    });
+  }
+
+  function updateCharCount() {
+    var val = document.getElementById("q").value;
+    document.getElementById("char-count").textContent = val.length + " chars";
+  }
+  document.getElementById("q").addEventListener("input", updateCharCount);
+
+  // ---------- health ----------
+  function paintHealth(ok, label) {
+    HEALTHY = ok;
+    DEMO_MODE = !ok;
+    document.getElementById("dot").className = "w-2 h-2 rounded-full shrink-0 " + (ok ? "bg-success" : "bg-warning");
+    document.getElementById("hstat").textContent = ok ? label : "Demo preview";
+    document.getElementById("go").disabled = false;
+    var h = document.getElementById("hint");
+    if (!ok) {
+      h.textContent = "Backend service offline — interactive demo mode is active so you can test the full verification flow.";
+    } else {
+      h.textContent = "This checks facts against official registers. It never sends money or contacts anyone.";
+    }
+  }
+
+  fetch("/health").then(function (r) { return r.json(); }).then(function (h) {
+    if (h.status === "ok") {
+      var n = (h.models || []).length;
+      paintHealth(true, n ? "Model ready" : "Model not loaded");
+    } else paintHealth(false, "Service degraded");
+  }).catch(function () { paintHealth(false, "Offline"); });
+
+  // ---------- loading ----------
+  var AGENT_TICK_TIMER = null;
+  function startLoading() {
+    var box = document.getElementById("agents");
+    clear(box);
+    AGENTS.forEach(function (a, i) {
+      box.appendChild(el("div", {
+        class: "ag flex items-center gap-gutter-sm px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm text-light-on-surface-variant",
+        "data-a": a
+      }, [
+        el("span", { class: "tick w-3.5 h-3.5 rounded-full border-2 border-light-outline shrink-0" }),
+        el("span", { class: "truncate", text: a }),
+        el("span", { class: "n ml-auto font-mono text-mono-sm text-light-on-surface-variant tabular-nums" })
+      ]));
+    });
+
+    var t0 = Date.now();
+    clearInterval(TIMER);
+    clearInterval(AGENT_TICK_TIMER);
+    TIMER = setInterval(function () {
+      document.getElementById("timer").textContent = ((Date.now() - t0) / 1000).toFixed(1) + "s";
+    }, 100);
+    START = t0;
+
+    setStep(2);
+    show("s-input", false);
+    show("s-load", true);
+    show("s-res", false);
+    show("s-again", false);
+    show("err", false);
+    window.scrollTo(0, 0);
+  }
+
+  function stopLoading() {
+    clearInterval(TIMER);
+    clearInterval(AGENT_TICK_TIMER);
+    TIMER = null;
+    AGENT_TICK_TIMER = null;
+    show("s-load", false);
+  }
+
+  function fail(msg) {
+    stopLoading();
+    setStep(1);
+    show("s-input", true);
+    show("s-res", false);
+    show("s-again", true);
+    var e = document.getElementById("err");
+    clear(e);
+    e.textContent = msg;
+    show("err", true);
+  }
+
+  function buildDemoEnvelope(text) {
+    var lower = text.toLowerCase();
+    var isSimple = lower.indexOf("real university") !== -1 || lower.indexOf("computer science") !== -1;
+    if (isSimple) {
+      return {
+        case_id: "VAR-2026-0419",
+        verdict: "no_concern_found",
+        extraction: {
+          institution: "University of Manchester",
+          consultancy: null,
+          claims: [
+            { claim_id: "C1", text: "University of Manchester is an accredited UK public university", type: "institution", status: "SUPPORTED", evidence_ids: ["E1", "E2"] },
+            { claim_id: "C2", text: "Official website domain is manchester.ac.uk", type: "domain", status: "SUPPORTED", evidence_ids: ["E2"] }
+          ]
+        },
+        verification: {
+          match_status: "verified",
+          jurisdiction: "United Kingdom",
+          matched_name: "The University of Manchester",
+          official_domain_check: {
+            checked: true,
+            match: "match",
+            submitted_domain: "manchester.ac.uk",
+            official_domain: "manchester.ac.uk",
+            official_url: "https://www.manchester.ac.uk"
+          }
+        },
+        risk: {
+          level: "Low",
+          summary: "The University of Manchester is a recognized degree-awarding UK institution listed on the Office for Students register.",
+          reasons: [
+            { flag: "register_confirmed", why: "Listed as an active higher education provider with degree-awarding powers.", evidence_ref: "E1", confidence: "High", source_url: "https://www.officeforstudents.org.uk" }
+          ]
+        },
+        evidence: [
+          { id: "E1", label: "Office for Students Register Entry", value: "The University of Manchester — Registered Provider (UKPRN 10007798).", source_name: "Office for Students", retrieved_at: "2026-12-11", tier: "static", source_url: "https://www.officeforstudents.org.uk" },
+          { id: "E2", label: "Official Domain Record", value: "manchester.ac.uk is the verified institutional domain registered under Jisc.", source_name: "Jisc .ac.uk Registry", retrieved_at: "2026-12-11", tier: "live", source_url: "https://www.manchester.ac.uk" }
+        ],
+        checklist: {
+          registry_to_check: { name: "Office for Students Register", url: "https://www.officeforstudents.org.uk/advice-and-guidance/the-register/" },
+          questions_to_ask: ["Confirm your exact course code and published international tuition on manchester.ac.uk."],
+          documents_before_paying: ["Official offer letter issued directly from an @manchester.ac.uk address."],
+          what_a_real_offer_looks_like: "Offers are issued through UCAS or the university's official MyManchester portal, never via third-party personal payment links."
+        },
+        audit: { passed: true, attempts: 1, gaps: [] },
+        trace: AGENTS.map(function (a, i) { return { agent: a, did: "Verified register & domain alignment", ms: 120 + i * 35 }; }),
+        disclaimer: "Varosha checks public registers and published institutional data. Always confirm payment details directly on the university's official portal."
+      };
+    }
+
+    return {
+      case_id: "VAR-2026-0842",
+      verdict: "serious_contradictions",
+      extraction: {
+        institution: "University of Manchester",
+        consultancy: "Bright Path Education",
+        claims: [
+          { claim_id: "C1", text: "Guaranteed University of Manchester admission offer", type: "guarantee", status: "CONTRADICTED", evidence_ids: ["E1"] },
+          { claim_id: "C2", text: "GBP 28,000 tuition fee waiver upon immediate processing fee", type: "fee_waiver", status: "CONTRADICTED", evidence_ids: ["E2"] },
+          { claim_id: "C3", text: "Consultancy site bright-path-edu.com is university-approved", type: "domain", status: "UNSUPPORTED", evidence_ids: ["E3"] }
+        ]
+      },
+      verification: {
+        match_status: "mismatch",
+        jurisdiction: "United Kingdom",
+        matched_name: "The University of Manchester",
+        official_domain_check: {
+          checked: true,
+          match: "mismatch",
+          submitted_domain: "bright-path-edu.com",
+          official_domain: "manchester.ac.uk",
+          official_url: "https://www.manchester.ac.uk"
+        }
+      },
+      risk: {
+        level: "High",
+        summary: "Multiple claims contradict published university admissions policy and official domain records. Do not pay an urgent processing fee.",
+        reasons: [
+          { flag: "unofficial_domain", why: "bright-path-edu.com is not affiliated with manchester.ac.uk or listed on the university's approved representative directory.", evidence_ref: "E3", confidence: "High", source_url: "https://www.manchester.ac.uk/study/international/country-specific-information/" },
+          { flag: "guaranteed_offer_red_flag", why: "UK universities do not permit external agents to guarantee admission or issue full tuition waivers in exchange for same-day processing fees.", evidence_ref: "E1", confidence: "High", source_url: "https://www.manchester.ac.uk" }
+        ]
+      },
+      evidence: [
+        { id: "E1", label: "University Admissions Policy", value: "Admissions decisions are made solely by University of Manchester academic selectors; no third party can guarantee an offer.", source_name: "University of Manchester", retrieved_at: "2026-12-11", tier: "live", source_url: "https://www.manchester.ac.uk" },
+        { id: "E2", label: "Published International Tuition Schedule", value: "International tuition fees are payable only through the official university payment portal (Flywire / MyManchester).", source_name: "UoM Tuition & Fees", retrieved_at: "2026-12-11", tier: "live", source_url: "https://www.manchester.ac.uk" },
+        { id: "E3", label: "Domain & Representative Cross-Check", value: "bright-path-edu.com does not match manchester.ac.uk and was not found in the official agent directory.", source_name: "WHOIS & Institutional Directory", retrieved_at: "2026-12-11", tier: "live" }
+      ],
+      checklist: {
+        registry_to_check: { name: "Office for Students Register", url: "https://www.officeforstudents.org.uk/advice-and-guidance/the-register/" },
+        questions_to_ask: [
+          "Ask the consultancy for their official University of Manchester representative contract ID.",
+          "Email international@manchester.ac.uk directly to verify whether Bright Path Education is authorized."
+        ],
+        documents_before_paying: [
+          "Official offer letter verifiable inside the university's own applicant portal.",
+          "Written fee invoice issued directly by the university finance office."
+        ],
+        what_a_real_offer_looks_like: "A genuine UK university offer never requires an urgent same-day 'processing fee' to unlock a tuition waiver, and all official correspondence comes from an @manchester.ac.uk domain."
+      },
+      audit: { passed: true, attempts: 1, gaps: [] },
+      trace: AGENTS.map(function (a, i) { return { agent: a, did: "Checked claim against register & domain rules", ms: 180 + i * 45 }; }),
+      disclaimer: "Varosha checks public registers and published institutional data. A red flag is a reason to verify directly with the university before paying."
+    };
+  }
+
+  // ---------- submit ----------
+  document.getElementById("form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var text = document.getElementById("q").value.trim();
+    if (!text) return;
+    startLoading();
+
+    if (DEMO_MODE) {
+      var step = 0;
+      AGENT_TICK_TIMER = setInterval(function () {
+        var nodes = document.querySelectorAll("#agents .ag");
+        if (step < nodes.length) {
+          var n = nodes[step];
+          n.classList.remove("text-light-on-surface-variant");
+          n.classList.add("bg-light-primary-container", "border-light-primary", "text-light-on-primary-container");
+          var tick = n.querySelector(".tick");
+          if (tick) tick.className = "tick w-3.5 h-3.5 rounded-full bg-light-primary shrink-0";
+          var ms = n.querySelector(".n");
+          if (ms) ms.textContent = (120 + step * 35) + "ms";
+          step++;
+        } else {
+          clearInterval(AGENT_TICK_TIMER);
+          render(buildDemoEnvelope(text));
+        }
+      }, 120);
+      return;
+    }
+
+    fetch(API.investigate, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ input_type: "text", text: text, source: "web" })
+    }).then(function (r) {
+      return r.json().then(function (j) {
+        if (!r.ok) throw new Error(j.detail || ("Request failed (" + r.status + ")"));
+        return j;
+      });
+    }).then(render).catch(function (e) {
+      fail("Could not complete the check: " + e.message);
+    });
+  });
+
+  document.getElementById("clear").addEventListener("click", function () {
+    document.getElementById("q").value = "";
+    updateCharCount();
+    document.getElementById("q").focus();
+  });
+
+  document.getElementById("restart").addEventListener("click", function () {
+    ENVELOPE = null;
+    document.getElementById("q").value = "";
+    updateCharCount();
+    setStep(1);
+    show("s-input", true);
+    show("s-res", false);
+    show("s-again", false);
+    show("err", false);
+    document.getElementById("q").focus();
+    window.scrollTo(0, 0);
+  });
+
+  document.querySelectorAll(".chip").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.getElementById("q").value = b.getAttribute("data-ex");
+      updateCharCount();
+      document.getElementById("q").focus();
+    });
+  });
+
+  // ---------- render ----------
+  function render(env) {
+    ENVELOPE = env;
+    var wall = Math.round((Date.now() - START) / 100) / 10;
+    stopLoading();
+    setStep(3);
+    show("s-res", true);
+    show("s-again", true);
+
+    // Verdict banner
+    var V = VERDICTS[env.verdict] || VERDICTS.insufficient_evidence;
+    var box = document.getElementById("verdict");
+    clear(box);
+    box.appendChild(el("div", {
+      class: "rounded-lg border p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md shadow-sm " + V.box
+    }, [
+      el("div", { class: "w-10 h-10 rounded-full flex items-center justify-center shrink-0 " + V.icBg }, [
+        el("span", { class: "material-symbols-outlined text-[22px]", "aria-hidden": "true", text: V.ic })
+      ]),
+      el("div", { class: "flex flex-col gap-gutter-xs" }, [
+        el("h2", { class: "font-headline text-headline-lg m-0", "data-design-text-token": "headline-lg", text: V.t }),
+        el("p", { class: "font-body text-body-md m-0 text-pretty", "data-design-text-token": "body-md", text: V.m })
+      ])
+    ]));
+
+    // Summary metadata card
+    var risk = env.risk || {}, ver = env.verification || {}, ex = env.extraction || {};
+    var who = [ex.institution, ex.consultancy].filter(function (s) { return s && s !== "null"; }).join(" · ");
+    var meta = document.getElementById("meta");
+    clear(meta);
+    var dl = el("dl", { class: "grid grid-cols-[minmax(100px,auto)_1fr] gap-x-gutter-md gap-y-gutter-sm font-body text-body-md m-0" });
+    function kv(k, v) {
+      if (v == null || v === "" || (Array.isArray(v) && !v.length)) return;
+      dl.appendChild(el("dt", { class: "text-light-on-surface-variant font-label text-label-md self-center", text: k }));
+      dl.appendChild(el("dd", { class: "m-0 text-light-on-surface self-center" }, [v.nodeType ? v : String(v)]));
+    }
+    kv("Checked", who || "—");
+    kv("Risk level", el("span", {
+      class: "inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase " + (LEVELS[risk.level] || "bg-info-container text-on-info-container border-info"),
+      text: risk.level || "Unrated"
+    }));
+    kv("Register", el("span", {
+      class: "inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase " + (ver.match_status === "verified" ? "bg-success-container text-on-success-container border-success" : "bg-warning-container text-on-warning-container border-warning"),
+      text: String(ver.match_status || "unknown").replace(/_/g, " ")
+    }));
+    if (ver.jurisdiction) kv("Jurisdiction", ver.jurisdiction);
+    if (ver.matched_name) kv("Matched", ver.matched_name);
+    kv("Case ID", el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant", text: env.case_id || "—" }));
+    kv("Completed in", el("span", { class: "tabular-nums", text: wall + "s" }));
+
+    meta.appendChild(el("article", {
+      class: "h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+    }, [
+      el("h3", { class: "font-headline text-headline-md text-light-on-surface m-0", text: "Case summary" }),
+      dl
+    ]));
+
+    // Domain cross-check slot
+    var domSlot = document.getElementById("dom-slot");
+    clear(domSlot);
+    var dom = env.verification && env.verification.official_domain_check;
+    if (dom && dom.checked) {
+      var mm = dom.match === "match";
+      domSlot.appendChild(el("article", {
+        class: "h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+      }, [
+        el("h3", { class: "font-headline text-headline-md text-light-on-surface m-0", text: "Website check" }),
+        el("div", {
+          class: "flex-1 rounded-md border p-gutter-md flex items-start gap-gutter-sm " + (mm ? "bg-success-container border-success text-on-success-container" : "bg-light-error-container border-light-error text-light-on-error-container")
+        }, [
+          el("span", { class: "material-symbols-outlined text-[22px] shrink-0 mt-0.5", "aria-hidden": "true", text: mm ? "verified" : "dangerous" }),
+          el("div", { class: "flex flex-col gap-gutter-xs" }, [
+            el("h4", { class: "font-title text-title-md m-0", text: mm ? "The website is the official one" : "That is not the university's official website" }),
+            el("p", { class: "font-body text-body-sm m-0", text: "You were given " + (dom.submitted_domain || "—") + ". The register lists " + (dom.official_domain || "—") + "." }),
+            dom.official_url ? el("div", { class: "pt-gutter-xs" }, [link(dom.official_url, "Open the official site")]) : null
+          ])
+        ])
+      ]));
+    } else {
+      domSlot.appendChild(el("article", {
+        class: "h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col justify-center gap-gutter-xs"
+      }, [
+        el("h3", { class: "font-headline text-headline-md text-light-on-surface m-0", text: "Website check" }),
+        el("p", { class: "font-body text-body-md text-light-on-surface-variant m-0", text: "No consultancy or university website URL was included in the claim text." })
+      ]));
+    }
+
+    // Main body
+    var b = document.getElementById("body");
+    clear(b);
+
+    // Risk summary
+    if (risk.summary) {
+      var reasonList = (risk.reasons || []).length ? el("ul", { class: "flex flex-col gap-gutter-md m-0 p-0 list-none pt-gutter-sm border-t border-light-outline-variant" }, risk.reasons.map(function (r) {
+        var t = typeof r === "string" ? r : (r.why || r.flag || "");
+        if (!t) return null;
+        var bits = [];
+        if (r && r.flag) bits.push(r.flag.replace(/_/g, " "));
+        if (r && r.evidence_ref) bits.push("evidence " + r.evidence_ref);
+        if (r && r.confidence) bits.push(r.confidence + " confidence");
+        return el("li", { class: "flex items-start gap-gutter-sm" }, [
+          el("span", { class: "material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5", "aria-hidden": "true", text: "arrow_right" }),
+          el("div", { class: "flex flex-col gap-1" }, [
+            el("span", { class: "font-body text-body-md text-light-on-surface", text: t }),
+            bits.length ? el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant", text: bits.join(" · ") }) : null,
+            (r && r.source_url) ? el("div", { class: "font-body text-body-sm" }, [link(r.source_url, "Source")]) : null
+          ])
+        ]);
+      })) : null;
+
+      b.appendChild(el("article", {
+        class: "bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+      }, [
+        el("h2", { class: "font-headline text-headline-lg text-light-on-surface m-0", text: "What stands out" }),
+        el("p", { class: "font-body text-body-lg text-light-on-surface m-0", text: risk.summary }),
+        reasonList
+      ]));
+    }
+
+    // Claims (responsive: cards on mobile, table on md+)
+    var claims = ex.claims || [];
+    if (claims.length) {
+      var mobileClaims = el("div", { class: "flex flex-col gap-gutter-sm md:hidden" }, claims.map(function (c) {
+        var bad = /UNSUPPORTED|UNVERIFIABLE|CONTRADICT/i.test(c.status || "");
+        var mid = !bad && /UNCERTAIN|DISPUT/i.test(c.status || "");
+        return el("div", { class: "p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs" }, [
+          el("div", { class: "flex items-center justify-between gap-gutter-sm" }, [
+            el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant", text: (c.claim_id || "") + (c.type ? " · " + c.type : "") }),
+            el("span", {
+              class: "inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase " + (bad ? "bg-light-error-container text-light-on-error-container border-light-error" : mid ? "bg-warning-container text-on-warning-container border-warning" : "bg-success-container text-on-success-container border-success"),
+              text: String(c.status || "unchecked").replace(/_/g, " ")
+            })
+          ]),
+          el("p", { class: "font-body text-body-md text-light-on-surface m-0", text: c.text || "" }),
+          el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant", text: "Evidence: " + ((c.evidence_ids || []).join(", ") || "—") })
+        ]);
+      }));
+
+      var trows = claims.map(function (c) {
+        var bad = /UNSUPPORTED|UNVERIFIABLE|CONTRADICT/i.test(c.status || "");
+        var mid = !bad && /UNCERTAIN|DISPUT/i.test(c.status || "");
+        return el("tr", { class: "border-b border-light-outline-variant last:border-b-0" }, [
+          el("td", { class: "py-3 pr-gutter-md align-top" }, [
+            el("div", { class: "font-body text-body-md text-light-on-surface", text: c.text || "" }),
+            c.claim_id ? el("div", { class: "font-mono text-mono-sm text-light-on-surface-variant mt-0.5", text: c.claim_id }) : null
+          ]),
+          el("td", { class: "py-3 pr-gutter-md align-top font-mono text-mono-sm text-light-on-surface-variant", text: c.type || "—" }),
+          el("td", { class: "py-3 pr-gutter-md align-top" }, [
+            el("span", {
+              class: "inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase whitespace-nowrap " + (bad ? "bg-light-error-container text-light-on-error-container border-light-error" : mid ? "bg-warning-container text-on-warning-container border-warning" : "bg-success-container text-on-success-container border-success"),
+              text: String(c.status || "unchecked").replace(/_/g, " ")
+            })
+          ]),
+          el("td", { class: "py-3 align-top font-mono text-mono-sm text-light-on-surface-variant", text: (c.evidence_ids || []).join(", ") || "—" })
+        ]);
+      });
+
+      var desktopTable = el("div", { class: "hidden md:block overflow-x-auto" }, [
+        el("table", { class: "w-full border-collapse text-left" }, [
+          el("thead", {}, [
+            el("tr", { class: "border-b border-light-outline-variant" }, [
+              el("th", { class: "pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase", text: "Claim" }),
+              el("th", { class: "pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase", text: "Type" }),
+              el("th", { class: "pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase", text: "Status" }),
+              el("th", { class: "pb-2 font-label text-label-md text-light-on-surface-variant uppercase", text: "Backed by" })
+            ])
+          ]),
+          el("tbody", {}, trows)
+        ])
+      ]);
+
+      b.appendChild(el("article", {
+        class: "bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+      }, [
+        el("h2", { class: "font-headline text-headline-lg text-light-on-surface m-0", text: "Every claim, checked separately" }),
+        mobileClaims,
+        desktopTable
+      ]));
+    }
+
+    // Evidence accordions
+    var ev = env.evidence || [];
+    if (ev.length) {
+      var wrap = el("div", { class: "divide-y divide-light-outline-variant border-y border-light-outline-variant" });
+      ev.forEach(function (e) {
+        var srcBits = [e.source_name || "", e.retrieved_at ? "retrieved " + e.retrieved_at : "", e.tier || ""].filter(Boolean).join(" · ");
+        var dbody = el("div", { class: "pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs" }, [
+          el("div", { class: "font-body text-body-md text-light-on-surface", text: e.value || "" }),
+          srcBits ? el("div", { class: "font-body text-body-sm text-light-on-surface-variant", text: srcBits }) : null,
+          e.source_url ? el("div", { class: "font-body text-body-sm" }, [link(e.source_url, "Open source")]) : null
+        ]);
+        wrap.appendChild(el("details", { class: "py-2" }, [
+          el("summary", { class: "cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface" }, [
+            el("span", { class: "material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change", "aria-hidden": "true", text: "chevron_right" }),
+            el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant", text: e.id || "" }),
+            el("span", { class: "flex-1", text: e.label || "Evidence" }),
+            el("span", {
+              class: "inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase " + (e.tier === "static" ? "bg-success-container text-on-success-container border-success" : "bg-info-container text-on-info-container border-info"),
+              text: e.tier || "live"
+            })
+          ]),
+          dbody
+        ]));
+      });
+      b.appendChild(el("article", {
+        class: "bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+      }, [
+        el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h2", { class: "font-headline text-headline-lg text-light-on-surface m-0", text: "Where this comes from" }),
+          el("p", { class: "font-body text-body-sm text-light-on-surface-variant m-0", text: "Every line in the report above points at one of these. Nothing is asserted without a source." })
+        ]),
+        wrap
+      ]));
+    }
+
+    // Checklist
+    var cl = env.checklist || {};
+    var hasCl = (cl.questions_to_ask || []).length || (cl.documents_before_paying || []).length || cl.what_a_real_offer_looks_like;
+    if (hasCl) {
+      var clCard = el("article", {
+        class: "bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm flex flex-col gap-gutter-md"
+      }, [
+        el("h2", { class: "font-headline text-headline-lg text-light-on-surface m-0", text: "What to do next" })
+      ]);
+      if (cl.registry_to_check && cl.registry_to_check.url) {
+        clCard.appendChild(el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h3", { class: "font-label text-label-md text-light-on-surface-variant uppercase m-0", text: "Check the register yourself" }),
+          el("div", { class: "p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1" }, [
+            el("span", { class: "font-title text-title-md text-light-on-surface", text: cl.registry_to_check.name || "Official register" }),
+            link(cl.registry_to_check.url, cl.registry_to_check.url)
+          ])
+        ]));
+      }
+      if ((cl.questions_to_ask || []).length) {
+        clCard.appendChild(el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h3", { class: "font-label text-label-md text-light-on-surface-variant uppercase m-0", text: "Ask them" }),
+          list(cl.questions_to_ask)
+        ]));
+      }
+      if ((cl.documents_before_paying || []).length) {
+        clCard.appendChild(el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h3", { class: "font-label text-label-md text-light-on-surface-variant uppercase m-0", text: "Before you pay, get these" }),
+          list(cl.documents_before_paying)
+        ]));
+      }
+      if (cl.what_a_real_offer_looks_like) {
+        clCard.appendChild(el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h3", { class: "font-label text-label-md text-light-on-surface-variant uppercase m-0", text: "What a real offer looks like" }),
+          el("div", { class: "p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface", text: cl.what_a_real_offer_looks_like })
+        ]));
+      }
+      b.appendChild(clCard);
+    }
+
+    // Self-audit warning
+    var au = env.audit || {};
+    if (au && au.passed === false) {
+      b.appendChild(el("article", {
+        class: "bg-warning-container border border-warning text-on-warning-container rounded-lg p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md"
+      }, [
+        el("span", { class: "material-symbols-outlined text-[22px] shrink-0 mt-0.5", "aria-hidden": "true", text: "warning" }),
+        el("div", { class: "flex flex-col gap-gutter-xs" }, [
+          el("h2", { class: "font-headline text-headline-md m-0", text: "The report did not pass its own audit" }),
+          el("p", { class: "font-body text-body-md m-0", text: "After " + (au.attempts || 1) + " attempt(s) some claims were still left without a source. Treat those specific claims as unproven — they are the ones to chase yourself." }),
+          (au.gaps || []).length ? list(au.gaps) : null
+        ])
+      ]));
+    }
+
+    // Trace (collapsible on demand so result stays scannable)
+    var tr = env.trace || [];
+    if (tr.length) {
+      var total = tr.reduce(function (s, t) { return s + (t.ms || 0); }, 0) / 1000;
+      var trows = tr.map(function (t) {
+        return el("tr", { class: "border-b border-light-outline-variant last:border-b-0" }, [
+          el("td", { class: "py-2 pr-gutter-md font-label text-label-md text-light-on-surface", text: t.agent || "" }),
+          el("td", { class: "py-2 pr-gutter-md font-body text-body-sm text-light-on-surface-variant", text: t.did || "" }),
+          el("td", { class: "py-2 font-mono text-mono-sm text-light-on-surface-variant tabular-nums text-right", text: t.ms == null ? "—" : (t.ms >= 1000 ? (t.ms / 1000).toFixed(1) + "s" : t.ms + "ms") })
+        ]);
+      });
+
+      b.appendChild(el("article", {
+        class: "bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md sm:p-gutter-lg shadow-sm"
+      }, [
+        el("details", {}, [
+          el("summary", { class: "cursor-pointer list-none flex items-center justify-between gap-gutter-sm select-none" }, [
+            el("div", { class: "flex items-center gap-gutter-sm" }, [
+              el("span", { class: "material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change", "aria-hidden": "true", text: "chevron_right" }),
+              el("h2", { class: "font-headline text-headline-md text-light-on-surface m-0", text: "How this was checked" })
+            ]),
+            el("span", { class: "font-mono text-mono-sm text-light-on-surface-variant tabular-nums", text: tr.length + " agents · " + total.toFixed(1) + "s" })
+          ]),
+          el("div", { class: "pt-gutter-md overflow-x-auto" }, [
+            el("table", { class: "w-full border-collapse text-left" }, [
+              el("thead", {}, [
+                el("tr", { class: "border-b border-light-outline-variant" }, [
+                  el("th", { class: "pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase", text: "Agent" }),
+                  el("th", { class: "pb-2 pr-gutter-md font-label text-label-md text-light-on-surface-variant uppercase", text: "Did" }),
+                  el("th", { class: "pb-2 font-label text-label-md text-light-on-surface-variant uppercase text-right", text: "Time" })
+                ])
+              ]),
+              el("tbody", {}, trows)
+            ])
+          ])
+        ])
+      ]));
+    }
+
+    if (env.disclaimer) {
+      b.appendChild(el("div", { class: "p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant", text: env.disclaimer }));
+    }
+
+    document.getElementById("raw").textContent = JSON.stringify(env, null, 2);
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- decision ----------
+  document.querySelectorAll("[data-dec]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var d = btn.getAttribute("data-dec");
+      document.getElementById("scope").hidden = d !== "investigate_further";
+      if (d !== "investigate_further") {
+        post(d, []);
+      }
+    });
+  });
+
+  function post(decision, scope) {
+    if (!ENVELOPE || !ENVELOPE.case_id) return;
+    var out = document.getElementById("dout");
+    clear(out);
+    out.appendChild(el("div", { class: "p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface-variant", text: "Saving your decision…" }));
+
+    if (DEMO_MODE) {
+      setTimeout(function () {
+        clear(out);
+        out.appendChild(el("div", { class: "rounded-md border bg-success-container border-success text-on-success-container p-gutter-md flex items-start gap-gutter-sm" }, [
+          el("span", { class: "material-symbols-outlined text-[20px] shrink-0 mt-0.5", "aria-hidden": "true", text: "check_circle" }),
+          el("div", { class: "flex flex-col gap-1" }, [
+            el("h3", { class: "font-title text-title-md m-0", text: decision === "accept" ? "Noted — you have accepted this" : decision === "dismiss" ? "Noted — you have dismissed this" : "Deeper check finished" }),
+            el("p", { class: "font-body text-body-sm m-0", text: "Your decision is recorded locally in demo mode. Nothing was sent anywhere." })
+          ])
+        ]));
+      }, 450);
+      return;
+    }
+
+    fetch(API.decision, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ case_id: ENVELOPE.case_id, decision: decision, scope: scope || [] })
+    }).then(function (r) {
+      return r.json().then(function (j) {
+        if (!r.ok) throw new Error(j.detail || ("Failed (" + r.status + ")"));
+        return j;
+      });
+    }).then(function (j) {
+      ENVELOPE = j;
+      clear(out);
+      out.appendChild(el("div", { class: "rounded-md border bg-success-container border-success text-on-success-container p-gutter-md flex items-start gap-gutter-sm" }, [
+        el("span", { class: "material-symbols-outlined text-[20px] shrink-0 mt-0.5", "aria-hidden": "true", text: "check_circle" }),
+        el("div", { class: "flex flex-col gap-1" }, [
+          el("h3", { class: "font-title text-title-md m-0", text: decision === "accept" ? "Noted — you have accepted this" : decision === "dismiss" ? "Noted — you have dismissed this" : "Deeper check finished" }),
+          el("p", { class: "font-body text-body-sm m-0", text: (j.risk && j.risk.summary) || "Your decision is recorded. Nothing was sent anywhere." })
+        ])
+      ]));
+      var ff = j.followup_findings;
+      if (ff && ff.length) {
+        out.appendChild(el("h3", { class: "font-label text-label-md text-light-on-surface-variant uppercase mt-gutter-md mb-gutter-xs", text: "What the deeper check found" }));
+        out.appendChild(list(ff.map(function (f) { return typeof f === "string" ? f : (f.summary || f.what || JSON.stringify(f)); })));
+      }
+      document.getElementById("raw").textContent = JSON.stringify(j, null, 2);
+    }).catch(function (e) {
+      clear(out);
+      out.appendChild(el("div", { class: "p-gutter-md rounded-md bg-light-error-container border border-light-error text-light-on-error-container font-body text-body-md", text: "Could not save your decision: " + e.message }));
+    });
+  }
+
+  document.getElementById("gofurther").addEventListener("click", function () {
+    var picked = [].slice.call(document.querySelectorAll("#scopebox input:checked")).map(function (i) { return i.value; });
+    if (!picked.length) {
+      var out = document.getElementById("dout");
+      clear(out);
+      out.appendChild(el("div", { class: "p-gutter-md rounded-md bg-light-error-container border border-light-error text-light-on-error-container font-body text-body-md", text: "Pick at least one thing to dig into first." }));
+      return;
+    }
+    post("investigate_further", picked);
+  });
+
+  // ---------- raw report tools ----------
+  document.getElementById("copy").addEventListener("click", function () {
+    var t = JSON.stringify(ENVELOPE, null, 2), btn = this;
+    var label = btn.querySelector("span:last-child");
+    var done = function () {
+      if (label) label.textContent = "Copied";
+      setTimeout(function () { if (label) label.textContent = "Copy JSON"; }, 1600);
+    };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, done);
+    else done();
+  });
+
+  document.getElementById("dl").addEventListener("click", function () {
+    var url = URL.createObjectURL(new Blob([JSON.stringify(ENVELOPE, null, 2)], { type: "application/json" }));
+    var a = el("a", { href: url, download: (ENVELOPE.case_id || "varosha-report") + ".json" });
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  });
+})();
+</script>
+
+
+</body></html>

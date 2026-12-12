@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varosha · Verification in Progress</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="19beb50e384fab2b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F6B3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E8F5EE',
+        'on-success-container': '#0B4D2B',
+        'warning': '#855207',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF4E3',
+        'on-warning-container': '#5E3904',
+        'info': '#1E40AF',
+        'on-info': '#FFFFFF',
+        'info-container': '#EEF3FF',
+        'on-info-container': '#162F80',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#172554',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDD5',
+        'light-on-tertiary-container': '#431407',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEA',
+        'light-on-error-container': '#7A110C',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#B9C7DF',
+        'dark-on-secondary': '#1E293B',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FDBA74',
+        'dark-on-tertiary': '#431407',
+        'dark-tertiary-container': '#7C2D12',
+        'dark-on-tertiary-container': '#FFEDD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes varosha-slide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(320%); }
+    }
+    .varosha-bar-fill {
+      animation: varosha-slide 1.2s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .varosha-bar-fill { animation: none; width: 45%; opacity: 0.8; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ============ HEADER ============ -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="../landing/VaroshaLanding.html" class="flex items-center gap-gutter-md min-w-0 no-underline">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          </div>
+          <div class="min-w-0">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Varosha</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Check a university, consultancy or scholarship claim before you pay anyone</p>
+          </div>
+        </a>
+
+        <div class="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant shrink-0">
+          <span class="w-2 h-2 rounded-full bg-success shrink-0"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Model ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ MAIN WORKSPACE ============ -->
+    <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg sm:py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Step Progress Bar (Step 2 Active) -->
+      <nav aria-label="Verification progress" class="grid grid-cols-3 gap-gutter-sm bg-light-surface-container-low p-1.5 rounded-md border border-light-outline-variant">
+        <a href="../claim-check/VaroshaClaimCheck.html" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">1. Paste claim</span>
+        </a>
+        <div class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">manage_search</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">2. Verify registers</span>
+        </div>
+        <a href="../claim-check-results/VaroshaResults.html" class="flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">fact_check</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">3. Review evidence</span>
+        </a>
+      </nav>
+
+      <!-- ============ LOADING CARD ============ -->
+      <section aria-live="polite" class="flex-1 flex flex-col justify-center">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">
+              <span class="w-2 h-2 rounded-full bg-light-primary animate-pulse" aria-hidden="true"></span>
+              <span>Verification in progress</span>
+            </span>
+
+            <div id="timer" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums mt-gutter-xs">5.3s</div>
+
+            <div class="flex flex-col gap-1 max-w-md">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface m-0">
+                Checking official registers and domain records
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant m-0 text-pretty">
+                Usually finishes in 30–60 seconds. You can keep this tab open while we gather the evidence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Progress Track -->
+          <div class="w-full max-w-xl mx-auto flex flex-col gap-gutter-xs">
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full w-2/5 rounded-full bg-light-primary varosha-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- 3-Phase Responsive Summary -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm">
+            <div class="p-gutter-md rounded-md bg-success-container border border-success text-on-success-container flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Claims extracted</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Names, fees &amp; URLs parsed</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded-md bg-light-primary-container border border-light-primary text-light-on-primary-container flex items-center gap-gutter-sm">
+              <span class="w-4 h-4 rounded-full border-2 border-light-primary border-t-transparent animate-spin shrink-0" aria-hidden="true"></span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Checking registers</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Matching domains &amp; providers</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">schedule</span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Building report</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Auditing sources &amp; checklist</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer -->
+          <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">lock</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Checks public registers only — nothing is sent anywhere.</span>
+            </div>
+            <a href="../claim-check-results/VaroshaResults.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline shrink-0">
+              <span>Preview completed report</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-lg px-gutter-md">
+      <p data-design-text-token="body-sm" class="max-w-4xl mx-auto text-center font-body text-body-sm text-light-on-surface-variant text-pretty">
+        Varosha · evidence, not accusations. A red flag is a reason to verify, not proof of fraud.
+      </p>
+    </footer>
+
+  </div>
+
+
+</body></html>
