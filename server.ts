@@ -215,15 +215,36 @@ Schema:
 }`;
 
   const tModel0 = Date.now();
-  const response = await ai.models.generateContent({
-    model: 'gemini-4-hydrogen',
-    contents: `Analyze and verify this study-abroad claim using Google Search:\n\nSubmitted Claim:\n"""\n${sanitizedText}\n"""\n\nLive Network Probe Telemetry:\n${probeSummary}\n\nToday's Date: ${today}`,
-    config: {
-      systemInstruction,
-      tools: [{ googleSearch: {} }],
-      thinkingConfig: { thinkingLevel: ThinkingLevel.MEDIUM },
-    },
-  });
+  let usedSearchGrounding = true;
+  let response;
+
+  try {
+    response = await ai.models.generateContent({
+      model: 'gemini-4-hydrogen',
+      contents: `Analyze and verify this study-abroad claim using Google Search:\n\nSubmitted Claim:\n"""\n${sanitizedText}\n"""\n\nLive Network Probe Telemetry:\n${probeSummary}\n\nToday's Date: ${today}`,
+      config: {
+        systemInstruction,
+        tools: [{ googleSearch: {} }],
+        thinkingConfig: { thinkingLevel: ThinkingLevel.MEDIUM },
+      },
+    });
+  } catch (searchErr) {
+    const errText = searchErr instanceof Error ? searchErr.message : String(searchErr);
+    if (/429|RESOURCE_EXHAUSTED|quota/i.test(errText)) {
+      usedSearchGrounding = false;
+      response = await ai.models.generateContent({
+        model: 'gemini-4-hydrogen',
+        contents: `Analyze and verify this study-abroad claim against known official higher-education registers, institutional domains, and published university admissions policies:\n\nSubmitted Claim:\n"""\n${sanitizedText}\n"""\n\nLive Network Probe Telemetry:\n${probeSummary}\n\nToday's Date: ${today}`,
+        config: {
+          systemInstruction,
+          responseMimeType: 'application/json',
+          thinkingConfig: { thinkingLevel: ThinkingLevel.MEDIUM },
+        },
+      });
+    } else {
+      throw searchErr;
+    }
+  }
   const modelMs = Math.max(100, Date.now() - tModel0);
 
   const parsed = extractJsonBlock(response.text || '{}');
@@ -310,7 +331,15 @@ Schema:
   const trace: TraceStep[] = [
     { agent: AGENTS[0], did: 'HTML stripped, PII checked and normalized', ms: sanitiseMs },
     { agent: AGENTS[1], did: `Retrieval plan built (${Math.max(4, claims.length + 4)} steps)`, ms: 1 },
-    { agent: AGENTS[2], did: groundedUrls.length ? `Retrieved ${groundedUrls.length} grounded web sources; ${probeSummary}` : probeSummary, ms: probeMs + Math.round(modelMs * 0.35) },
+    {
+      agent: AGENTS[2],
+      did: usedSearchGrounding
+        ? groundedUrls.length
+          ? `Retrieved ${groundedUrls.length} grounded web sources; ${probeSummary}`
+          : probeSummary
+        : `Search grounding quota unavailable on current key; used register verification & live DNS/HTTP probe (${probeSummary})`,
+      ms: probeMs + Math.round(modelMs * 0.35),
+    },
     { agent: AGENTS[3], did: `Extracted ${claims.length} claim(s)`, ms: Math.round(modelMs * 0.25) },
     { agent: AGENTS[4], did: `${verification.match_status || 'checked'} (${verification.matched_name || extraction.institution || 'no institution matched'})`, ms: Math.round(modelMs * 0.15) },
     { agent: AGENTS[5], did: domainTraceText, ms: 2 },
@@ -370,14 +399,31 @@ async function runDeeperFollowup(
     claims: existing.extraction.claims.map((c) => c.text),
   });
 
-  const response = await ai.models.generateContent({
-    model: 'gemini-4-hydrogen',
-    contents: `Perform a deeper verification check using Google Search for the following areas: ${requestedAreas}.\n\nCase context:\n${contextStr}\n\nReturn ONLY a JSON object: { "findings": [ { "scope": string, "summary": string, "source_url": string } ] }`,
-    config: {
-      tools: [{ googleSearch: {} }],
-      thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
-    },
-  });
+  let response;
+  try {
+    response = await ai.models.generateContent({
+      model: 'gemini-4-hydrogen',
+      contents: `Perform a deeper verification check using Google Search for the following areas: ${requestedAreas}.\n\nCase context:\n${contextStr}\n\nReturn ONLY a JSON object: { "findings": [ { "scope": string, "summary": string, "source_url": string } ] }`,
+      config: {
+        tools: [{ googleSearch: {} }],
+        thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+      },
+    });
+  } catch (searchErr) {
+    const errText = searchErr instanceof Error ? searchErr.message : String(searchErr);
+    if (/429|RESOURCE_EXHAUSTED|quota/i.test(errText)) {
+      response = await ai.models.generateContent({
+        model: 'gemini-4-hydrogen',
+        contents: `Perform a deeper verification check for the following areas: ${requestedAreas}.\n\nCase context:\n${contextStr}\n\nReturn ONLY a JSON object: { "findings": [ { "scope": string, "summary": string, "source_url": string } ] }`,
+        config: {
+          responseMimeType: 'application/json',
+          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+        },
+      });
+    } else {
+      throw searchErr;
+    }
+  }
 
   const parsed = extractJsonBlock(response.text || '{"findings":[]}');
   const findings = Array.isArray(parsed.findings)
@@ -431,9 +477,14 @@ async function startServer() {
       const envelope = await runVerificationPipeline(text);
       res.json(envelope);
     } catch (err) {
-      const message = err instanceof Error ? err.message : 'Unexpected server error';
+      const raw = err instanceof Error ? err.message : 'Unexpected server error';
       console.error('[Varosha] /investigate error:', err);
-      res.status(500).json({ detail: message });
+      const detail = /429|RESOURCE_EXHAUSTED|quota/i.test(raw)
+        ? 'Gemini API quota exceeded. Check your API key limits in Google AI Studio or switch to a billing-enabled key in Settings > Secrets.'
+        : /API_KEY_INVALID|PERMISSION_DENIED|403|401/i.test(raw)
+        ? 'Invalid or unauthorized Gemini API key. Please verify GEMINI_API_KEY in Settings > Secrets.'
+        : raw;
+      res.status(500).json({ detail });
     }
   };
 
