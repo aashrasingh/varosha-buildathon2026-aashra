@@ -211,17 +211,17 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
     <section aria-live="polite" className="flex flex-col gap-gutter-lg">
       {/* ============ VERDICT BANNER ============ */}
       <div
-        className={`rounded-lg border p-gutter-md sm:p-gutter-lg flex items-start gap-gutter-md shadow-sm ${verdictConfig.box}`}
+        className={`rounded-lg border p-gutter-md sm:p-gutter-lg flex items-start gap-3 sm:gap-gutter-md shadow-sm ${verdictConfig.box}`}
         role="status"
       >
         <div
-          className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 ${verdictConfig.icBg}`}
+          className={`w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center shrink-0 ${verdictConfig.icBg}`}
         >
-          <span className="material-symbols-outlined text-[22px]" aria-hidden="true">
+          <span className="material-symbols-outlined text-[20px] sm:text-[22px]" aria-hidden="true">
             {verdictConfig.icon}
           </span>
         </div>
-        <div className="flex flex-col gap-gutter-xs">
+        <div className="flex flex-col gap-gutter-xs min-w-0">
           <h2 className="font-headline text-headline-lg m-0">{verdictConfig.title}</h2>
           <p className="font-body text-body-md m-0 text-pretty">{verdictConfig.message}</p>
         </div>
@@ -233,11 +233,13 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
           <h3 className="font-headline text-headline-md text-light-on-surface m-0">
             Case summary
           </h3>
-          <dl className="grid grid-cols-[minmax(100px,auto)_1fr] gap-x-gutter-md gap-y-gutter-sm font-body text-body-md m-0">
-            <dt className="text-light-on-surface-variant font-label text-label-md self-center">
+          <dl className="grid grid-cols-[minmax(88px,auto)_1fr] sm:grid-cols-[minmax(100px,auto)_1fr] gap-x-3 sm:gap-x-gutter-md gap-y-2.5 sm:gap-y-gutter-sm font-body text-body-md m-0">
+            <dt className="text-light-on-surface-variant font-label text-label-md self-start sm:self-center">
               Checked
             </dt>
-            <dd className="m-0 text-light-on-surface self-center">{checkedWho || '—'}</dd>
+            <dd className="m-0 text-light-on-surface self-start sm:self-center">
+              {checkedWho || '—'}
+            </dd>
 
             <dt className="text-light-on-surface-variant font-label text-label-md self-center">
               Risk level
@@ -270,19 +272,23 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
 
             {ver.jurisdiction && (
               <>
-                <dt className="text-light-on-surface-variant font-label text-label-md self-center">
+                <dt className="text-light-on-surface-variant font-label text-label-md self-start sm:self-center">
                   Jurisdiction
                 </dt>
-                <dd className="m-0 text-light-on-surface self-center">{ver.jurisdiction}</dd>
+                <dd className="m-0 text-light-on-surface self-start sm:self-center">
+                  {ver.jurisdiction}
+                </dd>
               </>
             )}
 
             {ver.matched_name && (
               <>
-                <dt className="text-light-on-surface-variant font-label text-label-md self-center">
+                <dt className="text-light-on-surface-variant font-label text-label-md self-start sm:self-center">
                   Matched
                 </dt>
-                <dd className="m-0 text-light-on-surface self-center">{ver.matched_name}</dd>
+                <dd className="m-0 text-light-on-surface self-start sm:self-center">
+                  {ver.matched_name}
+                </dd>
               </>
             )}
 
@@ -320,7 +326,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
               >
                 {dom.match === 'match' ? 'verified' : 'dangerous'}
               </span>
-              <div className="flex flex-col gap-gutter-xs">
+              <div className="flex flex-col gap-gutter-xs min-w-0">
                 <h4 className="font-title text-title-md m-0">
                   {dom.match === 'match'
                     ? 'The website is the official one'
@@ -328,8 +334,8 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
                 </h4>
                 <p className="font-body text-body-sm m-0">
                   You were given{' '}
-                  <span className="font-mono">{dom.submitted_domain || '—'}</span>. The register
-                  lists <span className="font-mono">{dom.official_domain || '—'}</span>.
+                  <span className="font-mono break-all">{dom.submitted_domain || '—'}</span>. The register
+                  lists <span className="font-mono break-all">{dom.official_domain || '—'}</span>.
                 </p>
                 {dom.official_url && (
                   <div className="pt-gutter-xs">
@@ -439,13 +445,13 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
                       : 'bg-light-surface-container-low border-light-outline-variant'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-gutter-sm">
+                  <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-gutter-sm">
                     <span className="font-mono text-mono-sm text-light-on-surface-variant">
                       {c.claim_id}
                       {c.type ? ` · ${c.type}` : ''}
                     </span>
                     <span
-                      className={`inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-md uppercase ${getClaimBadgeClass(
+                      className={`inline-flex items-center px-2 py-0.5 rounded-full border font-label text-label-sm sm:text-label-md uppercase ${getClaimBadgeClass(
                         c.status || ''
                       )}`}
                     >
@@ -541,19 +547,19 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
                 .join(' · ');
               return (
                 <details key={e.id || idx} className="py-2">
-                  <summary className="cursor-pointer list-none flex items-center gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
+                  <summary className="cursor-pointer list-none flex items-center gap-2 sm:gap-gutter-sm py-1.5 font-title text-title-md text-light-on-surface select-none">
                     <span
-                      className="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change"
+                      className="material-symbols-outlined text-[20px] text-light-on-surface-variant varosha-chevron transition-transform duration-state-change shrink-0"
                       aria-hidden="true"
                     >
                       chevron_right
                     </span>
-                    <span className="font-mono text-mono-sm text-light-on-surface-variant">
+                    <span className="font-mono text-mono-sm text-light-on-surface-variant shrink-0">
                       {e.id}
                     </span>
-                    <span className="flex-1">{e.label || 'Evidence'}</span>
+                    <span className="flex-1 min-w-0 leading-snug">{e.label || 'Evidence'}</span>
                     <span
-                      className={`inline-flex items-center px-2.5 py-0.5 rounded-full border font-label text-label-md uppercase ${
+                      className={`inline-flex items-center px-2 py-0.5 sm:px-2.5 rounded-full border font-label text-label-sm sm:text-label-md uppercase shrink-0 ${
                         e.tier === 'static'
                           ? 'bg-success-container text-on-success-container border-success'
                           : 'bg-info-container text-on-info-container border-info'
@@ -562,7 +568,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
                       {e.tier || 'live'}
                     </span>
                   </summary>
-                  <div className="pb-3 pt-1 pl-7 flex flex-col gap-gutter-xs">
+                  <div className="pb-3 pt-1 pl-2 sm:pl-7 flex flex-col gap-gutter-xs">
                     <div className="font-body text-body-md text-light-on-surface">{e.value}</div>
                     {srcBits && (
                       <div className="font-body text-body-sm text-light-on-surface-variant">
@@ -739,7 +745,27 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
               calls are made by these agents; the facts are decided by the gates between them.
             </p>
 
-            <div className="pt-gutter-md overflow-x-auto">
+            {/* Mobile Stacked Trace (< sm) */}
+            <div className="sm:hidden pt-gutter-sm flex flex-col divide-y divide-light-outline-variant">
+              {trace.map((t, idx) => (
+                <div key={`${t.agent}-m-${idx}`} className="py-2.5 flex flex-col gap-0.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-label text-label-md text-light-on-surface">
+                      {t.agent}
+                    </span>
+                    <span className="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">
+                      {t.ms >= 1000 ? `${(t.ms / 1000).toFixed(1)}s` : `${t.ms}ms`}
+                    </span>
+                  </div>
+                  <span className="font-body text-body-sm text-light-on-surface-variant">
+                    {t.did}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop Trace Table (sm+) */}
+            <div className="hidden sm:block pt-gutter-md overflow-x-auto">
               <table className="w-full border-collapse text-left">
                 <thead>
                   <tr className="border-b border-light-outline-variant">
@@ -794,12 +820,12 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
           </p>
         </header>
 
-        <div className="flex flex-wrap items-center gap-gutter-sm">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-gutter-sm">
           <button
             type="button"
             disabled={decisionLoading}
             onClick={() => handleDecisionClick('investigate_further')}
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
           >
             <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
               plagiarism
@@ -811,7 +837,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
             type="button"
             disabled={decisionLoading}
             onClick={() => handleDecisionClick('accept')}
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
           >
             <span>I accept this — move on</span>
           </button>
@@ -820,7 +846,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
             type="button"
             disabled={decisionLoading}
             onClick={() => handleDecisionClick('dismiss')}
-            className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
           >
             <span>Dismiss, I have decided</span>
           </button>
@@ -857,7 +883,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
                 type="button"
                 disabled={decisionLoading}
                 onClick={handleRunDeeperCheck}
-                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary cursor-pointer disabled:opacity-50"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary cursor-pointer disabled:opacity-50"
               >
                 <span>{decisionLoading ? 'Running deeper check…' : 'Run the deeper check'}</span>
               </button>
@@ -949,11 +975,11 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
               The complete evidence envelope, exactly as the API returns it.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-gutter-sm">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-gutter-sm">
             <button
               type="button"
               onClick={handleCopyJson}
-              className="inline-flex items-center gap-gutter-xs px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low cursor-pointer whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-gutter-xs px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low cursor-pointer whitespace-nowrap shrink-0"
             >
               <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
                 content_copy
@@ -963,7 +989,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
             <button
               type="button"
               onClick={handleDownloadJson}
-              className="inline-flex items-center gap-gutter-xs px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low cursor-pointer whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-gutter-xs px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low cursor-pointer whitespace-nowrap shrink-0"
             >
               <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
                 download
@@ -996,7 +1022,7 @@ export const VerificationResults: React.FC<VerificationResultsProps> = ({
         <button
           type="button"
           onClick={onRestart}
-          className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shadow-sm cursor-pointer whitespace-nowrap shrink-0"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shadow-sm cursor-pointer whitespace-nowrap shrink-0"
         >
           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
             refresh

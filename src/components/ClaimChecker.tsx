@@ -187,18 +187,18 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body">
       {/* ============ HEADER ============ */}
       <header className="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
-        <div className="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div className="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-2.5 sm:py-gutter-md flex items-center justify-between gap-3 sm:gap-gutter-md">
           <button
             type="button"
             onClick={onBackHome}
-            className="flex items-center gap-gutter-md min-w-0 text-left cursor-pointer group"
+            className="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0 text-left cursor-pointer group"
           >
             <div
-              className="w-10 h-10 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm group-hover:opacity-95 transition-opacity"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm group-hover:opacity-95 transition-opacity"
               aria-hidden="true"
             >
               <span
-                className="material-symbols-outlined text-[22px]"
+                className="material-symbols-outlined text-[20px] sm:text-[22px]"
                 style={{ fontVariationSettings: "'FILL' 1" }}
               >
                 verified_user
@@ -208,13 +208,13 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
               <h1 className="font-headline text-headline-md text-light-on-surface leading-tight m-0">
                 Varosha
               </h1>
-              <p className="font-body text-body-sm text-light-on-surface-variant text-pretty m-0">
+              <p className="hidden sm:block font-body text-body-sm text-light-on-surface-variant text-pretty m-0">
                 Check a university, consultancy or scholarship claim before you pay anyone
               </p>
             </div>
           </button>
 
-          <div className="inline-flex items-center gap-gutter-sm px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant shrink-0">
+          <div className="inline-flex items-center gap-gutter-xs sm:gap-gutter-sm px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant shrink-0">
             <span
               className={`w-2 h-2 rounded-full shrink-0 ${
                 health.ok === true
@@ -224,7 +224,7 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
                   : 'bg-light-outline'
               }`}
             ></span>
-            <span className="font-label text-label-md text-light-on-surface-variant whitespace-nowrap">
+            <span className="font-label text-label-sm sm:text-label-md text-light-on-surface-variant whitespace-nowrap">
               {health.label}
             </span>
           </div>
@@ -232,11 +232,11 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
       </header>
 
       {/* ============ MAIN WORKSPACE ============ */}
-      <main className="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg sm:py-gutter-xl flex flex-col gap-gutter-lg">
+      <main className="flex-1 w-full max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md sm:py-gutter-xl flex flex-col gap-gutter-md sm:gap-gutter-lg">
         {/* Step Progress Bar */}
         <nav
           aria-label="Verification progress"
-          className="grid grid-cols-3 gap-gutter-sm bg-light-surface-container-low p-1.5 rounded-md border border-light-outline-variant"
+          className="grid grid-cols-3 gap-1 sm:gap-gutter-sm bg-light-surface-container-low p-1 sm:p-1.5 rounded-md border border-light-outline-variant"
         >
           <button
             type="button"
@@ -244,39 +244,45 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
               if (step !== 2) setStep(1);
             }}
             disabled={step === 2}
-            className={`flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
+            className={`min-w-0 flex items-center justify-center gap-1 sm:gap-gutter-xs py-2 px-1.5 sm:px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
               step === 1
                 ? 'bg-light-surface-container-lowest text-light-on-surface shadow-sm'
                 : 'text-light-on-surface-variant hover:text-light-on-surface cursor-pointer'
             }`}
           >
             <span
-              className={`material-symbols-outlined text-[16px] ${
+              className={`material-symbols-outlined text-[15px] sm:text-[16px] shrink-0 ${
                 step > 1 ? 'text-success' : step === 1 ? 'text-light-primary' : ''
               }`}
               aria-hidden="true"
             >
               {step > 1 ? 'check_circle' : 'edit_note'}
             </span>
-            <span className="font-label text-label-md">1. Paste claim</span>
+            <span className="font-label text-label-sm sm:text-label-md truncate sm:hidden">
+              1. Paste
+            </span>
+            <span className="font-label text-label-md hidden sm:inline">1. Paste claim</span>
           </button>
 
           <div
-            className={`flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
+            className={`min-w-0 flex items-center justify-center gap-1 sm:gap-gutter-xs py-2 px-1.5 sm:px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
               step === 2
                 ? 'bg-light-surface-container-lowest text-light-on-surface shadow-sm'
                 : 'text-light-on-surface-variant'
             }`}
           >
             <span
-              className={`material-symbols-outlined text-[16px] ${
+              className={`material-symbols-outlined text-[15px] sm:text-[16px] shrink-0 ${
                 step > 2 ? 'text-success' : step === 2 ? 'text-light-primary' : ''
               }`}
               aria-hidden="true"
             >
               {step > 2 ? 'check_circle' : 'manage_search'}
             </span>
-            <span className="font-label text-label-md">2. Verify registers</span>
+            <span className="font-label text-label-sm sm:text-label-md truncate sm:hidden">
+              2. Verify
+            </span>
+            <span className="font-label text-label-md hidden sm:inline">2. Verify registers</span>
           </div>
 
           <button
@@ -285,7 +291,7 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
               if (envelope && step !== 2) setStep(3);
             }}
             disabled={!envelope || step === 2}
-            className={`flex items-center justify-center gap-gutter-xs py-2 px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
+            className={`min-w-0 flex items-center justify-center gap-1 sm:gap-gutter-xs py-2 px-1.5 sm:px-gutter-sm rounded-sm transition-colors duration-state-change whitespace-nowrap ${
               step === 3
                 ? 'bg-light-surface-container-lowest text-light-on-surface shadow-sm'
                 : envelope && step !== 2
@@ -294,14 +300,17 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
             }`}
           >
             <span
-              className={`material-symbols-outlined text-[16px] ${
+              className={`material-symbols-outlined text-[15px] sm:text-[16px] shrink-0 ${
                 step === 3 ? 'text-light-primary' : ''
               }`}
               aria-hidden="true"
             >
               fact_check
             </span>
-            <span className="font-label text-label-md">3. Review evidence</span>
+            <span className="font-label text-label-sm sm:text-label-md truncate sm:hidden">
+              3. Results
+            </span>
+            <span className="font-label text-label-md hidden sm:inline">3. Review evidence</span>
           </button>
         </nav>
 
@@ -446,7 +455,7 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
         {/* ============ STEP 2 : LOADING ============ */}
         {step === 2 && (
           <section aria-live="polite" className="flex-1 flex flex-col justify-center">
-            <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
               <div className="flex flex-col items-center text-center gap-gutter-sm">
                 <span className="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
                   <span

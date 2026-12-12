@@ -15,7 +15,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body">
       {/* ============ TOP NAVIGATION ============ */}
       <header className="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
-        <div className="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex items-center justify-between gap-8">
+        <div className="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-3 sm:py-gutter-md flex items-center justify-between gap-3 sm:gap-8">
           <a
             href="#top"
             className="flex items-center gap-gutter-sm text-light-on-surface no-underline whitespace-nowrap shrink-0"
@@ -73,7 +73,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
             <button
               type="button"
               onClick={() => onOpenChecker()}
-              className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center justify-center gap-gutter-xs px-3 py-2 sm:px-gutter-md sm:py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md sm:text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer"
             >
               <span>Open Claim Checker</span>
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
@@ -86,7 +86,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
 
       <main id="top" className="flex-1 flex flex-col">
         {/* ============ HERO SECTION ============ */}
-        <section className="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg pt-gutter-xl pb-section sm:py-16 flex flex-col items-center text-center gap-gutter-lg">
+        <section className="max-w-6xl mx-auto w-full px-gutter-md sm:px-gutter-lg pt-gutter-lg pb-gutter-xl sm:py-16 flex flex-col items-center text-center gap-gutter-md sm:gap-gutter-lg">
           <div className="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container border border-light-outline-variant">
             <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
               shield_lock
@@ -129,7 +129,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
           {/* Product Preview Card */}
           <div className="w-full max-w-4xl mt-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-xl shadow-sm overflow-hidden text-left">
             <div className="px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
-              <div className="flex items-center gap-gutter-xs" aria-hidden="true">
+              <div className="hidden sm:flex items-center gap-gutter-xs" aria-hidden="true">
                 <span className="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
                 <span className="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
                 <span className="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
@@ -183,7 +183,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
                     </p>
                   </div>
                 </div>
-                <div className="pt-gutter-xs border-t border-light-error/30 flex items-center justify-between gap-gutter-sm">
+                <div className="pt-gutter-xs border-t border-light-error/30 flex flex-wrap sm:flex-nowrap items-center justify-between gap-gutter-sm">
                   <span className="font-label text-label-md">
                     3 claims checked · 3 official sources
                   </span>
@@ -573,7 +573,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
               <article className="h-full bg-light-surface-container-lowest border-2 border-light-primary rounded-lg p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
                 <div className="flex flex-col gap-gutter-md">
                   <div className="flex flex-col gap-gutter-xs">
-                    <div className="flex items-center justify-between gap-gutter-sm">
+                    <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
                       <h3 className="font-title text-title-md text-light-on-surface">
                         Applicant Plus
                       </h3>
