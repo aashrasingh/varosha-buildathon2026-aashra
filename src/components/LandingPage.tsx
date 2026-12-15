@@ -791,7 +791,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onOpenChecker }) => {
                 </span>
               </summary>
               <p className="font-body text-body-md text-light-on-surface-variant pt-gutter-sm m-0">
-                A live 11-agent verification usually completes in 30–60 seconds, and you can also
+                A live 11-agent verification usually completes in just a few seconds, and you can also
                 test the full workflow immediately using the built-in sample claims.
               </p>
             </details>

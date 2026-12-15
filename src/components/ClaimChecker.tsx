@@ -107,18 +107,18 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
     };
   }, []);
 
+  const [liveStatus, setLiveStatus] = useState<string>(
+    'Checking official registers and domain records'
+  );
+
   useEffect(() => {
     if (step !== 2) return;
     const timer = setInterval(() => {
       setElapsedMs(Date.now() - startTimeRef.current);
     }, 100);
-    const agentTimer = setInterval(() => {
-      setCompletedAgents((prev) => (prev < AGENTS.length - 1 ? prev + 1 : prev));
-    }, 450);
 
     return () => {
       clearInterval(timer);
-      clearInterval(agentTimer);
     };
   }, [step]);
 
@@ -129,27 +129,79 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
 
     setErrorMsg(null);
     setCompletedAgents(0);
+    setLiveStatus('Checking official registers and domain records');
     setElapsedMs(0);
     startTimeRef.current = Date.now();
     setStep(2);
     window.scrollTo(0, 0);
 
     try {
-      const response = await fetch('/api/investigate', {
+      const response = await fetch('/api/investigate/stream', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ input_type: 'text', text: trimmed, source: 'web' }),
       });
 
-      const data = await response.json();
+      const contentType = response.headers.get('content-type') || '';
       if (!response.ok) {
-        throw new Error(data.detail || `Request failed (${response.status})`);
+        const errData = await response.json().catch(() => ({}));
+        throw new Error(errData.detail || `Request failed (${response.status})`);
+      }
+
+      let finalEnvelope: VerificationEnvelope | null = null;
+
+      if (contentType.includes('text/event-stream') && response.body) {
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = '';
+
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+
+          const blocks = buffer.split(/\r?\n\r?\n/);
+          buffer = blocks.pop() || '';
+
+          for (const block of blocks) {
+            const lines = block.split(/\r?\n/);
+            let eventName = 'message';
+            let dataLine = '';
+            for (const line of lines) {
+              if (line.startsWith('event:')) {
+                eventName = line.slice(6).trim();
+              } else if (line.startsWith('data:')) {
+                dataLine += line.slice(5).trim();
+              }
+            }
+            if (!dataLine) continue;
+            const payload = JSON.parse(dataLine);
+            if (eventName === 'progress') {
+              if (typeof payload.completedAgents === 'number') {
+                setCompletedAgents(payload.completedAgents);
+              }
+              if (typeof payload.message === 'string' && payload.message) {
+                setLiveStatus(payload.message);
+              }
+            } else if (eventName === 'result') {
+              finalEnvelope = payload as VerificationEnvelope;
+            } else if (eventName === 'error') {
+              throw new Error(payload.detail || 'Verification failed');
+            }
+          }
+        }
+      } else {
+        finalEnvelope = (await response.json()) as VerificationEnvelope;
+      }
+
+      if (!finalEnvelope) {
+        throw new Error('Verification stream ended before returning a report.');
       }
 
       const wallSec = Math.max(0.1, Math.round((Date.now() - startTimeRef.current) / 100) / 10);
       setCompletedAgents(AGENTS.length);
       setFinalDurationSec(wallSec);
-      setEnvelope(data as VerificationEnvelope);
+      setEnvelope(finalEnvelope);
       setStep(3);
       window.scrollTo(0, 0);
     } catch (err) {
@@ -468,11 +520,11 @@ export const ClaimChecker: React.FC<ClaimCheckerProps> = ({
 
                 <div className="flex flex-col gap-1 max-w-md">
                   <h2 className="font-headline text-headline-md text-light-on-surface m-0">
-                    Checking official registers and domain records
+                    {liveStatus}
                   </h2>
                   <p className="font-body text-body-md text-light-on-surface-variant m-0 text-pretty">
-                    Eleven agents are working. Usually finishes in 10–30 seconds. You can keep this
-                    tab open while we gather the evidence.
+                    Eleven agents are working in parallel with live register and DNS checks. Usually
+                    finishes in a few seconds.
                   </p>
                 </div>
               </div>
